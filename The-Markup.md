@@ -65,3 +65,6 @@ http://bit.ly/9bzLYZ
 <meta http-equiv="cleartype" content="on">
 ```
 Mobile Internet Explorer allows us to activate ClearType technology for smoothing fonts for easy reading
+
+###For SEO: avoid duplicated content
+<link rel="alternate" media="handheld" href="" /> 
