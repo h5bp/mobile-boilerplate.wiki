@@ -19,6 +19,7 @@ cachebusting - why and how to use ?v=1
 ###References
 [[Mobile Matrices]]<br />
 [[Official Documentations]]<br />
-[[Blog and Articles]]
+[[Blog and Articles]]<br />
+[[Books]]
 
 
