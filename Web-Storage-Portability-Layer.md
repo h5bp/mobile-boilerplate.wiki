@@ -1,0 +1,1 @@
+The web storage portability layer (WSPL) provides a single portable asynchronous programming model API to access a database provided by either Google Gears or HTML5
