@@ -1,11 +1,20 @@
 ##The basics of Boilerplate
-the markup - a walk through the techniques in the markup<br />
-the style - a walk through the techniques in the stylesheets<br />
+The Markup - a walk through the techniques in the markup<br />
+The Style - a walk through the techniques in the stylesheets<br />
 sitemap.xml - mobile sitemap
 
 ##Tools
 Google Analytics For Mobile - Google Analytics for low end devices<br />
-Mobile Bookmark Bubble - Bookmark bubble to help user add website to Home Screen<br />
+Mobile Bookmark Bubble - bookmark bubble to help user add website to Home Screen<br />
 WURFL - Device Description Repository<br />
 Web Storage Portability Layer
+
+##Web Server Configuration
+.htaccess<br />
+cachebusting - why and how to use ?v=1
+
+##References
+Official Documentations
+Blog and Articles
+
 
