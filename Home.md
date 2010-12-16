@@ -3,7 +3,8 @@
 ###The basics of Boilerplate
 [[The Markup]] - a walk through the techniques in the markup<br />
 The Style - a walk through the techniques in the stylesheets<br />
-sitemap.xml - mobile sitemap
+sitemap.xml - mobile sitemap<br />
+default.manifest - iPhone web caching
 
 ###Tools
 Google Analytics For Mobile - Google Analytics for low end devices<br />
