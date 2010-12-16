@@ -14,9 +14,12 @@
 </ul>
 <h3>Android Browser useful guidelines</h3>
 <ul>
+<li><a href="http://developer.android.com/guide/webapps/index.html" target="_blank">Web Apps Overview</a></li>
 <li><a href="http://developer.android.com/guide/webapps/targeting.html" target="_blank">Targeting Screens from Android Web Apps</a></li>
 <li><a href="http://developer.android.com/guide/webapps/webview.html" target="_blank">Building Android Web Apps with WebView</a> (hybrid development)</li>
 <li><a href="http://developer.android.com/guide/webapps/debugging.html" target="_blank">Debugging WebApps in Android Browser</a></li>
+<li><a href="http://developer.android.com/guide/webapps/debugging.html" target="_blank">Debugging WebApps in Android Browser</a></li>
+<li><a href="http://developer.android.com/guide/webapps/best-practices.html" target="_blank">Best Practices for Web Apps</a></li>
 </ul>
 <h3>Nokia and Symbian useful guidelines</h3>
 
