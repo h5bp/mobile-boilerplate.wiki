@@ -1,1 +1,0 @@
-Welcome to the mobile-html5-boilerplate wiki!
