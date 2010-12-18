@@ -13,3 +13,4 @@
 
 <a href="http://davidbcalhoun.com/" target="_blank">David B. Calhoun - Developer Blog</a> - David Calhoun, frontend engineer working for Yahoo! Mobile team.<br />
 <a href="http://waynepan.com/" target="_blank">Wayne Pan</a> - Wayne Pan, engineer working for Google AdMob
+<a href="http://www.quirksmode.org/mobile/" target="_blank">Quirksmode Mobile</a>
