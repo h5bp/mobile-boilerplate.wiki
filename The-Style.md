@@ -1,6 +1,70 @@
-Mobile helper class and media query
-Prevent text resize in webkit browser
-Prevent callout
-HTML5 contenteditable attribute on mobile
-S60 3.x and 5.0 devices which animated gif fix
-Text overflow with ellipsis
+###Mobile helper class and media query
+```css
+/*
+ * Media queries for responsive design
+ */
+
+
+/* Smartphones (portrait and landscape) ----------- */
+@media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
+/* Styles */
+}
+
+/* Smartphones (landscape) ----------- */
+@media only screen and (min-width : 321px) {
+/* Styles */
+}
+
+/* Smartphones (portrait) ----------- */
+@media only screen and (max-width : 320px) {
+/* Styles */
+}
+
+/* iPads (portrait and landscape) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
+/* Styles */
+}
+
+/* iPads (landscape) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : landscape) {
+/* Styles */
+}
+
+/* iPads (portrait) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : portrait) {
+/* Styles */
+}
+
+/* iPhone 4 and high pixel ratio devices ----------- */
+@media
+only screen and (-webkit-min-device-pixel-ratio : 1.5),
+only screen and (min-device-pixel-ratio : 1.5) {
+/* Styles */
+}
+```
+###Prevent text resize in webkit browser
+```css
+body {
+    -webkit-text-size-adjust: none;
+}
+```
+###Prevent callout
+```css
+.nocallout {-webkit-touch-callout: none;}
+```
+###HTML5 contenteditable attribute on mobile
+```css
+textarea.contenteditable {-webkit-appearance: none;}
+```
+###S60 3.x and 5.0 devices which animated gif fix
+```css
+.displaynone{position: absolute; left: -100%;}
+```
+###Text overflow with ellipsis
+```css
+.ellipsis {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+```
