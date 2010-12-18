@@ -4,6 +4,7 @@
 [[The Markup]] - a walk through the techniques in the markup<br />
 [[The Style]] - a walk through the techniques in the stylesheets<br />
 [[sitemap.xml]] - mobile sitemap<br />
+[[Image Directory]] - explore mobile image directory structure<br />
 default.manifest - iPhone web caching
 
 ###Tools
