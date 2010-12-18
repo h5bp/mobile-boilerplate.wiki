@@ -18,12 +18,11 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 ###Tools
 [[Google Analytics For Mobile]] - Google Analytics for low end devices<br />
 [[Mobile Bookmark Bubble]] - bookmark bubble to help user add website to Home Screen<br />
-WURFL - Device Description Repository<br />
+[[WURFL]] - Device Description Repository<br />
 [[Web Storage Portability Layer]]
 
 ###Web Server Configuration
-.htaccess<br />
-cachebusting - why and how to use ?v=1
+[[Mobile MIME Types]]
 
 ###References
 [[Official Documentations]]<br />
