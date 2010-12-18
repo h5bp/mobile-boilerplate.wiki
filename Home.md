@@ -27,7 +27,7 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 ###References
 [[Official Documentations]]<br />
 [[Blog and Articles]]<br />
-[[Books]]
+[[Books]]<br />
 [[Mobile Matrices]]<br />
 
 
