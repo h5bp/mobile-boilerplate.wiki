@@ -2,6 +2,8 @@
 
 Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 default for web developer to quickly start their web development. This documentation contains the list of articles about the Mobile HTML5 Boilerplate, only mobile specific topics are addressed here, if you previously never used HTML5 Boilerplate before, it's good to have a read of <a href="https://github.com/paulirish/html5-boilerplate/wiki">the wiki under the main project</a>.
 
+##Mobile HTML5 Boilerplate
+
 ###The Basics of Boilerplate
 [[The Markup]] - a walk through the techniques in the markup<br />
 [[The Style]] - a walk through the techniques in the stylesheets<br />
