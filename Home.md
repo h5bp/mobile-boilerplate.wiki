@@ -24,10 +24,17 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 ###Web Server Configuration
 [[Mobile MIME Types]]
 
-###References
+
+##Beyond the Boilerplate
+
+###Web Performance Optimization
+<a href="http://pcapperf.appspot.com/">PCAP Web Performance Analyzer</a>
+
+###Mobile Design and User Experience
+<a href="http://library.forum.nokia.com/topic/Design_and_User_Experience_Library/GUID-A8DF3EB8-E97C-4DA0-95F6-F464ECC995BC_cover.html">Design and User Experience Library v2.1</a>
+
+##References
 [[Official Documentations]]<br />
 [[Blog and Articles]]<br />
 [[Books]]<br />
 [[Mobile Matrices]]<br />
-
-
