@@ -1,0 +1,2 @@
+Because the full version of Firebug can't be installed on mobile browsers, Firebug Lite serves as the debugging tool, because it's JavaScript based, so it can installed on any browser by including the script in a web page.<br/><br />
+Remember this is for development process, it should be removed in production. 
