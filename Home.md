@@ -26,8 +26,8 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 [[Web Storage Portability Layer]] - a Common API for Web Storage
 
 ####Web Server Configuration
-[[Mobile MIME Types]]
-[[Transcoding Prevention]]
+[[Mobile MIME Types]] - make mobile specific files recognizable<br />
+[[Transcoding Prevention]] - prevent transcoders from altering mobile web content
 
 
 ##Beyond the Boilerplate
