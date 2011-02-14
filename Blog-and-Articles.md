@@ -1,7 +1,7 @@
 <a href="http://blogs.msdn.com/b/iemobile/" target="_blank">IE for Windows Phone Team Weblog</a><br />
 <a href="http://davidbcalhoun.com/" target="_blank">David B. Calhoun - Developer Blog</a> - David Calhoun, frontend engineer working for Yahoo! Mobile team.<br />
 <a href="http://waynepan.com/" target="_blank">Wayne Pan</a> - Wayne Pan, engineer working for Google AdMob<br />
-<a href="http://www.quirksmode.org/mobile/" target="_blank">Quirksmode Mobile</a>
+<a href="http://www.quirksmode.org/mobile/" target="_blank">Quirksmode Mobile</a><br />
 **Gmail for Mobile HTML5 Series:**
 
 1. <a href="http://googlecode.blogspot.com/2009/04/gmail-for-mobile-html5-series-using.html" target="_blank">Using AppCache to Launch Offline - Part 1</a><br />
