@@ -27,6 +27,7 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 
 ####Web Server Configuration
 [[Mobile MIME Types]]
+[[Transcoding Prevention]]
 
 
 ##Beyond the Boilerplate
