@@ -4,35 +4,37 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 
 ##Mobile HTML5 Boilerplate
 
-###The Basics of Boilerplate
+####The Basics of Boilerplate
 [[The Markup]] - a walk through the techniques in the markup<br />
 [[The Style]] - a walk through the techniques in the stylesheets<br />
 
-###Caching
+####Caching
 [[default.manifest]] - iPhone web caching
 
-###Image Directory
+####Image Directory
 [[Image Directory]] - explore mobile image directory structure<br />
 
-###SEO
+####SEO
 [[sitemap.xml]] - mobile sitemap<br />
 
-###Tools
+####Debugging
+[[Firebug Lite]]
+
+####Tools
 [[Google Analytics For Mobile]] - Google Analytics for low end devices<br />
 [[Mobile Bookmark Bubble]] - bookmark bubble to help user add website to Home Screen<br />
-[[WURFL]] - Device Description Repository<br />
 [[Web Storage Portability Layer]]
 
-###Web Server Configuration
+####Web Server Configuration
 [[Mobile MIME Types]]
 
 
 ##Beyond the Boilerplate
 
-###Web Performance Optimization
+####Web Performance Optimization
 <a href="http://pcapperf.appspot.com/">PCAP Web Performance Analyzer</a>
 
-###Mobile Design and User Experience
+####Mobile Design and User Experience
 <a href="http://library.forum.nokia.com/topic/Design_and_User_Experience_Library/GUID-A8DF3EB8-E97C-4DA0-95F6-F464ECC995BC_cover.html">Design and User Experience Library v2.1</a>
 
 ##References
