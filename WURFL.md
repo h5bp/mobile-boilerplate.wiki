@@ -1,1 +1,0 @@
-WURFL is a Device Description Repository, a catalogue of mobile device information and a framework for adaptation of mobile applications.
