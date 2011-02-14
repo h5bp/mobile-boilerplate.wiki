@@ -5,5 +5,5 @@ The line of code below in the .htaccess file could prevent content transcoders f
 `Cache-Control: no-transform`
 
 Read more at the articles below:
-http://mobiforge.com/developing/blog/responsible-reformatting
-http://mobiforge.com/developing/story/setting-http-headers-advise-transcoding-proxies
+<a href="http://mobiforge.com/developing/blog/responsible-reformatting" target="_blank">http://mobiforge.com/developing/blog/responsible-reformatting</a><br />
+<a href="http://mobiforge.com/developing/story/setting-http-headers-advise-transcoding-proxies" target="_blank">http://mobiforge.com/developing/story/setting-http-headers-advise-transcoding-proxies</a>
