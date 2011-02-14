@@ -18,12 +18,12 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 [[sitemap.xml]] - mobile sitemap<br />
 
 ####Debugging
-[[Firebug Lite]]
+[[Firebug Lite]] - Web debugging
 
 ####Tools
 [[Google Analytics For Mobile]] - Google Analytics for low end devices<br />
 [[Mobile Bookmark Bubble]] - bookmark bubble to help user add website to Home Screen<br />
-[[Web Storage Portability Layer]]
+[[Web Storage Portability Layer]] - A Common API for Web Storage
 
 ####Web Server Configuration
 [[Mobile MIME Types]]
