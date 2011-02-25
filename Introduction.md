@@ -1,6 +1,9 @@
 Mobile Boilerplate (Beta) http://html5boilerplate.com
 
 v0.91 (code named Secret Diary)
+
+<a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a>
+
 Summary:
 
 This is a set of features made specifically for mobile development, with following included:
@@ -22,6 +25,7 @@ CSS:
    4. HTML5 contenteditable attribute on mobile
    5. S60 3.x and 5.0 devices which animated gif fix
    6. Text overflow with ellipsis
+   7. Media query polyfill for low end smartphone. 
 
 JavaScript:
 
