@@ -1,13 +1,12 @@
 Mobile Boilerplate (Beta) http://html5boilerplate.com
 
-v0.91 (code named Secret Diary)
+### <a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a> v0.91 (codename Secret Diary)
 
-<a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a>
-
-## Summary:
+#### Summary:
 
 This is a set of features made specifically for mobile development, with following included:
-Markup:
+
+##Markup:
 
    1. Home page icon for Android,iOS,Nokia (http://bit.ly/4bzrUX)
    2. Mobile IE conditional switch
@@ -57,10 +56,20 @@ Markup:
    6. GA for low end mobile devices (http://bit.ly/aMzwkO)
    7. Mobile build tool
 
+## Like it?
+
+# [[Read the full documenatation|https://github.com/shichuan/mobile-html5-boilerplate/wiki]]
+
 ## License:
 Major components:
 
-Respond.js: Dual licensed under the MIT or GPL Version 2 licenses Bookmark bubble library: Apache License, Version 2.0 Web Storage Portability Layer: Apache License, Version 2.0 Modernizr: MIT/BSD license jQuery: MIT/GPL license DD_belatedPNG: MIT license YUI Profiling: BSD license HTML5Doctor CSS reset: Creative Commons 3.0 BY CSS Reset Reloaded: Public Domain
-Everything else:
+Respond.js: Dual licensed under the MIT or GPL Version 2 licenses 
+Bookmark bubble library: Apache License, Version 2.0 
+Web Storage Portability Layer: Apache License, Version 2.0 
+Modernizr: MIT/BSD license jQuery: MIT/GPL license 
+DD_belatedPNG: MIT license 
+YUI Profiling: BSD license 
+HTML5Doctor CSS reset: Creative Commons 3.0 BY 
+CSS Reset Reloaded: Public Domain
 
-The Unlicense (aka: public domain)
+Everything else: The Unlicense (aka: public domain)
