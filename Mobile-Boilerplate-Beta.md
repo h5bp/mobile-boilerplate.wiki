@@ -8,32 +8,32 @@ This is a set of features made specifically for mobile development, with followi
 
 ##Markup:
 
-   1. Home page icon for Android,iOS,Nokia [[http://bit.ly/4bzrUX]]
+   1. Home page icon for Android, iOS, Nokia [[http://bit.ly/4bzrUX]]
    2. Mobile IE conditional switch
-   3. Cross browser viewport optimization for Android,iOS,IE,Nokia,Blackberry [[http://bit.ly/c2b5GG]]
-   4. Mobile IE better Font rendering
+   3. Cross-browser viewport optimization for Android, iOS, Mobile IE, Nokia, Blackberry [[http://bit.ly/c2b5GG]]
+   4. Better font rendering in Mobile IE
    5. Prevent scaling [[http://bit.ly/blMIej]]
-   6. iPhone full screen mode [[http://bit.ly/c2b5GG]]
+   6. iPhone full-screen mode [[http://bit.ly/c2b5GG]]
    7. SEO - avoid duplicated content
 
 ## CSS:
 
    1. Mobile helper class and media query
-   2. Prevent text resize in ie/webkit browser
+   2. Prevent text resizing in IE/webkit browsers
    3. Prevent callout
    4. HTML5 contenteditable attribute on mobile
    5. S60 3.x and 5.0 devices which animated gif fix
    6. Text overflow with ellipsis
-   7. Media query polyfill for low end smartphone. 
+   7. Media query polyfill for low-end smartphones. 
 
 ## JavaScript:
 
-   1. Touch/Gesture Events events (touchstart touchmove touchend touchcancel, gesturestart gesturechange gestureend)
-   2. Orientationchange events (portrait landscape)
-   3. Tap events (tap taphold)
-   4. Swipe events (swipe swipeleft swiperight)
-   5. Scroll events (scrollstart scrollstop)
-   6. Cross browser CSS media queries
+   1. Touch/Gesture Events events: touchstart, touchmove, touchend, touchcancel, gesturestart, gesturechange, gestureend.
+   2. Orientationchange events: portrait, landscape.
+   3. Tap events: tap, taphold.
+   4. Swipe events: swipe, swipeleft, swiperight.
+   5. Scroll events: scrollstart, scrollstop.
+   6. Cross-browser CSS media queries
    7. Textarea autogrow [[http://bit.ly/4D1NnN]]
    8. Hide webkit chrome
    9. Load Stylesheet
@@ -43,7 +43,7 @@ This is a set of features made specifically for mobile development, with followi
 
    1. Added Blackberry MIME type for Apache, IIS server [[http://bit.ly/gUBtIE]]
    2. Added Nokia MIME type
-   3. Prevent Transcoding
+   3. Prevent transcoding
    4. Mobile site redirection
 
 ## General:
@@ -58,7 +58,7 @@ This is a set of features made specifically for mobile development, with followi
 
 ## Like it?
 
-# [[Read the full documenatation|https://github.com/shichuan/mobile-html5-boilerplate/wiki]]
+# [[Read the full documentation|https://github.com/shichuan/mobile-html5-boilerplate/wiki]]
 
 ## License:
 Major components:
