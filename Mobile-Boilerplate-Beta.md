@@ -1,4 +1,4 @@
-Mobile Boilerplate (Beta) http://html5boilerplate.com
+Mobile Boilerplate (Beta) [[http://html5boilerplate.com]]
 
 ### <a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a> v0.91 (codename Secret Diary)
 
@@ -8,12 +8,12 @@ This is a set of features made specifically for mobile development, with followi
 
 ##Markup:
 
-   1. Home page icon for Android,iOS,Nokia (http://bit.ly/4bzrUX)
+   1. Home page icon for Android,iOS,Nokia [[http://bit.ly/4bzrUX]]
    2. Mobile IE conditional switch
-   3. Cross browser viewport optimization for Android,iOS,IE,Nokia,Blackberry (http://bit.ly/c2b5GG)
+   3. Cross browser viewport optimization for Android,iOS,IE,Nokia,Blackberry [[http://bit.ly/c2b5GG]]
    4. Mobile IE better Font rendering
-   5. Prevent scaling (http://bit.ly/blMIej)
-   6. iPhone full screen mode (http://bit.ly/c2b5GG)
+   5. Prevent scaling [[http://bit.ly/blMIej]]
+   6. iPhone full screen mode [[http://bit.ly/c2b5GG]]
    7. SEO - avoid duplicated content
 
 ## CSS:
@@ -34,26 +34,26 @@ This is a set of features made specifically for mobile development, with followi
    4. Swipe events (swipe swipeleft swiperight)
    5. Scroll events (scrollstart scrollstop)
    6. Cross browser CSS media queries
-   7. Textarea autogrow (http://bit.ly/4D1NnN)
+   7. Textarea autogrow [[http://bit.ly/4D1NnN]]
    8. Hide webkit chrome
    9. Load Stylesheet
   10. Firebug lite debugger
 
 ## Server:
 
-   1. Added Blackberry MIME type for Apache, IIS server (http://bit.ly/gUBtIE)
+   1. Added Blackberry MIME type for Apache, IIS server [[http://bit.ly/gUBtIE]]
    2. Added Nokia MIME type
    3. Prevent Transcoding
    4. Mobile site redirection
 
 ## General:
 
-   1. HTML5 offline caching for smartphone (http://bit.ly/1yqPo2)
-   2. Mobile sitemap (http://bit.ly/uom43)
-   3. Mobile bookmark bubble (http://bit.ly/b1dh6a)
-   4. Browser Database Wrapper API (http://bit.ly/TJXll)
-   5. User Agent Detection (http://bit.ly/9deoAd)
-   6. GA for low end mobile devices (http://bit.ly/aMzwkO)
+   1. HTML5 offline caching for smartphone [[http://bit.ly/1yqPo2]]
+   2. Mobile sitemap [[http://bit.ly/uom43]]
+   3. Mobile bookmark bubble [[http://bit.ly/b1dh6a]]
+   4. Browser Database Wrapper API [[http://bit.ly/TJXll]]
+   5. User Agent Detection [[http://bit.ly/9deoAd]]
+   6. GA for low end mobile devices [[http://bit.ly/aMzwkO]]
    7. Mobile build tool
 
 ## Like it?
