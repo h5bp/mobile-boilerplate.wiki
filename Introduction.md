@@ -4,7 +4,7 @@ v0.91 (code named Secret Diary)
 
 <a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a>
 
-Summary:
+## Summary:
 
 This is a set of features made specifically for mobile development, with following included:
 Markup:
@@ -17,7 +17,7 @@ Markup:
    6. iPhone full screen mode (http://bit.ly/c2b5GG)
    7. SEO - avoid duplicated content
 
-CSS:
+## CSS:
 
    1. Mobile helper class and media query
    2. Prevent text resize in ie/webkit browser
@@ -27,7 +27,7 @@ CSS:
    6. Text overflow with ellipsis
    7. Media query polyfill for low end smartphone. 
 
-JavaScript:
+## JavaScript:
 
    1. Touch/Gesture Events events (touchstart touchmove touchend touchcancel, gesturestart gesturechange gestureend)
    2. Orientationchange events (portrait landscape)
@@ -40,14 +40,14 @@ JavaScript:
    9. Load Stylesheet
   10. Firebug lite debugger
 
-Server:
+## Server:
 
    1. Added Blackberry MIME type for Apache, IIS server (http://bit.ly/gUBtIE)
    2. Added Nokia MIME type
    3. Prevent Transcoding
    4. Mobile site redirection
 
-General:
+## General:
 
    1. HTML5 offline caching for smartphone (http://bit.ly/1yqPo2)
    2. Mobile sitemap (http://bit.ly/uom43)
@@ -57,7 +57,7 @@ General:
    6. GA for low end mobile devices (http://bit.ly/aMzwkO)
    7. Mobile build tool
 
-License:
+## License:
 Major components:
 
 Respond.js: Dual licensed under the MIT or GPL Version 2 licenses Bookmark bubble library: Apache License, Version 2.0 Web Storage Portability Layer: Apache License, Version 2.0 Modernizr: MIT/BSD license jQuery: MIT/GPL license DD_belatedPNG: MIT license YUI Profiling: BSD license HTML5Doctor CSS reset: Creative Commons 3.0 BY CSS Reset Reloaded: Public Domain
