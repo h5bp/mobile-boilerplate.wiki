@@ -4,7 +4,7 @@ Below are the 6 things that matter to a designer/developer when it comes to mobi
 
 If you don’t use width=device-width, on iPhone your page will stretches over the full available width of the layout viewport, which is 980px on iPhone, if you use width=device-width, your page will fit into screen size of 320px on iPhone.
 
-![Viewport](http://lh5.googleusercontent.com/_Ivh-Q9a0IUw/TXTi-WaDVAI/AAAAAAAAAJg/1OfifLiIDZk/viewport.png)
+![Viewport](http://lh4.googleusercontent.com/_Ivh-Q9a0IUw/TXTpluwJ7AI/AAAAAAAAAKo/YyWmRri5UUM/viewport.png)
 
 **Question**: Shall I use width=device-width?
 **Answer**:
