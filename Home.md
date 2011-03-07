@@ -8,6 +8,7 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 
 [[The Markup]] - a walk through the techniques in the markup<br />
 [[The Style]] - a walk through the techniques in the stylesheets<br />
+[[Mobile Viewport]] - things you need to know about mobile viewport<br />
 
 ####Caching
 [[default.manifest]] - iPhone web caching
