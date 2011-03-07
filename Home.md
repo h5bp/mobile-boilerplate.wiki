@@ -39,8 +39,11 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 ####Mobile Design and User Experience
 <a href="http://library.forum.nokia.com/topic/Design_and_User_Experience_Library/GUID-A8DF3EB8-E97C-4DA0-95F6-F464ECC995BC_cover.html">Design and User Experience Library v2.1</a>
 
+
 ##References
+
 [[Official Documentations]]<br />
 [[Blog and Articles]]<br />
 [[Books]]<br />
 [[Mobile Matrices]]<br />
+[[Reference sheet for mobile platforms]]
