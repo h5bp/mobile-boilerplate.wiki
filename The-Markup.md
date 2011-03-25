@@ -48,3 +48,25 @@ For nokia devices
 ```
 Mobile Internet Explorer allows us to activate ClearType technology for smoothing fonts for easy reading
 
+###iOS web app 
+
+```html
+<meta name="apple-mobile-web-app-capable" content="yes">
+```
+Make web page to run in full screen mode when launched from home screen icon, hide address bar and component bar at the browser top and bottom
+
+```html
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+```
+styles the bar at the top of browser
+
+```html
+<link rel="apple-touch-startup-image" href="img/l/splash.png">
+```
+a slpash image at used when the page is loading
+
+###More tags for your 'head'
+```html
+<!-- more tags for your 'head' to consider https://gist.github.com/849231 -->
+```
+Other tags that can be used in the head section
