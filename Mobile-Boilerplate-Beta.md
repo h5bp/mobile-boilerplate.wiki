@@ -13,7 +13,7 @@ This is a set of features made specifically for mobile development, with followi
    3. Cross-browser viewport optimization for Android, iOS, Mobile IE, Nokia, Blackberry [[http://bit.ly/c2b5GG]]
    4. Better font rendering in Mobile IE
    5. Prevent scaling [[http://bit.ly/blMIej]]
-   6. iPhone full-screen mode [[http://bit.ly/c2b5GG]]
+   6. iPhone web app meta [[http://bit.ly/c2b5GG]]
    7. SEO - avoid duplicated content
 
 ## CSS:
@@ -28,16 +28,12 @@ This is a set of features made specifically for mobile development, with followi
 
 ## JavaScript:
 
-   1. Touch/Gesture Events events: touchstart, touchmove, touchend, touchcancel, gesturestart, gesturechange, gestureend.
-   2. Orientationchange events: portrait, landscape.
-   3. Tap events: tap, taphold.
-   4. Swipe events: swipe, swipeleft, swiperight.
-   5. Scroll events: scrollstart, scrollstop.
-   6. Cross-browser CSS media queries
-   7. Textarea autogrow [[http://bit.ly/4D1NnN]]
-   8. Hide webkit chrome
-   9. Load Stylesheet
-  10. Firebug lite debugger
+   1. INSTANT button click event
+   2. Hide webkit chrome
+   3. Textarea autogrow
+   4. Cross iOS preload screen
+   4. Cross-browser CSS media queries
+   5. Firebug lite debugger
 
 ## Server:
 
