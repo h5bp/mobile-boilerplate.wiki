@@ -21,6 +21,27 @@ Microsoft indroduced MobileOptimized tag for the PocketPC.
 ```
 This is more widely supported by modern smartphones, include but not limited to: iOS, Android, Palm Pre, Blackberry, Windows Phone 7.
 
+###Home screen icon set
+```html
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="img/h/apple-touch-icon.png">
+```
+For iPhone 4 with high-resolution Retina display
+
+```html
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="img/m/apple-touch-icon.png">
+```
+For first-generation iPad
+
+```html
+<link rel="apple-touch-icon-precomposed" href="img/l/apple-touch-icon-precomposed.png">
+```
+For non-Retina iPhone, iPod Touch, and Android 2.1+ devices
+
+```html
+<link rel="shortcut icon" href="img/l/apple-touch-icon.png">
+```
+For nokia devices
+
 ###Mobile Internet Explorer ClearType Technology
 ```html
 <meta http-equiv="cleartype" content="on">
