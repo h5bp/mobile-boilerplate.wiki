@@ -1,7 +1,8 @@
 ##Storing Data on the Client
 The manifest file specifies the resources—such as HTML, JavaScript, CSS, and image files —to downloaded and store in the application cache. After the first time a webpage is loaded, the resources specified in the manifest file are obtained from the application cache, not the web server.
 
-###List of files that you want to cache
+###CACHE MANIFEST
+List of files that you want to cache
 ```
 CACHE MANIFEST
 # version 1
@@ -17,13 +18,15 @@ js/libs/modernizr-1.7.min.js
 js/libs/css3-mediaqueries.js
 ```
 
-###List of files that you DON't want to cache, you don't have to list all the individual files if they share the same prefix
+###NETWORK
+List of files that you DON't want to cache, you don't have to list all the individual files if they share the same prefix
 ```
 NETWORK:
 #http://example.com/api/
 ```
 
-###Fallbacks for the above list
+###FALLBACK
+Fallbacks for the above list
 ```
 FALLBACK:
 ```
