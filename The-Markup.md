@@ -70,3 +70,11 @@ a slpash image at used when the page is loading
 <!-- more tags for your 'head' to consider https://gist.github.com/849231 -->
 ```
 Other tags that can be used in the head section
+
+###CSS3 Media Queries for Windows Phone 7
+```html
+<!--[if IEMobile 7 ]>
+  <script src="js/libs/css3-mediaqueries.js"></script>
+<![endif]-->
+```
+Windows Phone 7 uses IE7 as the engine, and to make it work with Media Queries, this polyfill is loaded only if IEMobile 7 is detected.
