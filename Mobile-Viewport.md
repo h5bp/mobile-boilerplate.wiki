@@ -58,7 +58,7 @@ only screen and (min-device-pixel-ratio : 1.5) {
 **Question**: When do I need to use it?
 **Answer**: When you try to display something in high res when user is surfing from a high end device.
 
-###6. viewport target-densitydpi=device-dpi
+###6. viewport target-densitydpi=160dpi
 
 The easiest way to explain this is to think about your desktop, on the same monitor if you ajust resolution, your desktop icons look smaller when you use high resolution, and they become bigger when you use low resolution.
 
@@ -66,7 +66,7 @@ When you set target-densitydpi=device-dpi, with the same physical phone size, im
 
 So what’s the problem with that? We are fine with it when we adjust our monitor. The problem is the dpi on a high resolution device can be twice as high as a low resolution device, such big difference can make your pixel related everything shrink into half the size. So based on the design principle of “Priority of constituencies,” this method is hard to implement. Here is Paul’s screenshots:
 google mobile with target-densityDpi=400dpi (equiv to =deviceDpi on a real 400dpi device): http://paulirish.com/i/afc0.png
-google mobile without target-densityDpi (also equiv to =160dpi):
+google mobile with target-densityDpi=160dpi:
 http://paulirish.com/i/0ee0.png
 
 Question: Is there a iPhone equivalent of target-densitydpi=device-dpi?
