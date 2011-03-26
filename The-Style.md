@@ -46,6 +46,7 @@ only screen and (min-device-pixel-ratio : 1.5) {
 ```css
 body {
     -webkit-text-size-adjust: none;
+	-ms-text-size-adjust: none;
 }
 ```
 ###Prevent callout
