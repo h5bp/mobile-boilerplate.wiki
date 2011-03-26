@@ -1,5 +1,5 @@
-Mobile web images can be divided into low,medium and high resolution.
+Mobile web images directory structure is divided into low, medium and high resolution.
 
-images/l
-images/m
-images/h
+img/l
+img/m
+img/h
