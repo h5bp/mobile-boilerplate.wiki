@@ -1,4 +1,4 @@
-Mobile Boilerplate (Beta) [[http://html5boilerplate.com]]
+Mobile Boilerplate [[http://html5boilerplate.com]]
 
 ### <a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a> v1.0 (codename Secret Diary)
 
