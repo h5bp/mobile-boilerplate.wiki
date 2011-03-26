@@ -1,4 +1,6 @@
 ###Mobile helper class and media query
+Hardboiled CSS3 Media Queries is a very good Media Queries boilerplate made by Andy Clarke, and it's modified and included in Mobile HTML5 Boilerplate beta. To know what the modification is, read more here (http://www.blog.highub.com/mobile-2/revisit-hardboiled-css3-media-queries/)
+
 ```css
 /*
  * Media queries for responsive design
@@ -6,17 +8,17 @@
 
 
 /* Smartphones (portrait and landscape) ----------- */
-@media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
+@media only screen and (min-device-width : 320px) and (max-device-width : 569px) {
 /* Styles */
 }
 
 /* Smartphones (landscape) ----------- */
-@media only screen and (min-width : 321px) {
+@media only screen and (min-width : 321px) and (max-device-width : 569px) {
 /* Styles */
 }
 
 /* Smartphones (portrait) ----------- */
-@media only screen and (max-width : 320px) {
+@media only screen and (max-width : 320px) and (max-device-width: 320px) {
 /* Styles */
 }
 
