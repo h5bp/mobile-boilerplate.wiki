@@ -1,6 +1,6 @@
 Mobile Boilerplate (Beta) [[http://html5boilerplate.com]]
 
-### <a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a> v0.91 (codename Secret Diary)
+### <a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a> v1.0 (codename Secret Diary)
 
 #### Summary:
 
@@ -37,7 +37,7 @@ This is a set of features made specifically for mobile development, with followi
 
 ## Server:
 
-   1. Added Blackberry MIME type for Apache[[http://bit.ly/gUBtIE]]
+   1. Added Blackberry MIME type for Apache
    2. Added Nokia MIME type
    3. Prevent transcoding
    4. Mobile site redirection
