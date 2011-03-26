@@ -8,12 +8,12 @@ This is a set of features made specifically for mobile development, with followi
 
 ##Markup:
 
-   1. Home page icon for Android, iOS, Nokia [[http://bit.ly/4bzrUX]]
+   1. Home page icon for Android, iOS, Nokia 
    2. Mobile IE conditional switch
-   3. Cross-browser viewport optimization for Android, iOS, Mobile IE, Nokia, Blackberry [[http://bit.ly/c2b5GG]]
+   3. Cross-browser viewport optimization for Android, iOS, Mobile IE, Nokia, Blackberry
    4. Better font rendering in Mobile IE
-   5. Prevent scaling [[http://bit.ly/blMIej]]
-   6. iPhone web app meta [[http://bit.ly/c2b5GG]]
+   5. Prevent scaling 
+   6. iPhone web app meta 
    7. SEO - avoid duplicated content
 
 ## CSS:
@@ -37,19 +37,19 @@ This is a set of features made specifically for mobile development, with followi
 
 ## Server:
 
-   1. Added Blackberry MIME type for Apache, IIS server [[http://bit.ly/gUBtIE]]
+   1. Added Blackberry MIME type for Apache[[http://bit.ly/gUBtIE]]
    2. Added Nokia MIME type
    3. Prevent transcoding
    4. Mobile site redirection
 
 ## General:
 
-   1. HTML5 offline caching for smartphone [[http://bit.ly/1yqPo2]]
-   2. Mobile sitemap [[http://bit.ly/uom43]]
-   3. Mobile bookmark bubble [[http://bit.ly/b1dh6a]]
-   4. Browser Database Wrapper API [[http://bit.ly/TJXll]]
-   5. User Agent Detection [[http://bit.ly/9deoAd]]
-   6. GA for low end mobile devices [[http://bit.ly/aMzwkO]]
+   1. HTML5 offline caching for smartphone 
+   2. Mobile sitemap 
+   3. Mobile bookmark bubble 
+   4. Browser Database Wrapper API
+   5. User Agent Detection 
+   6. GA for low end mobile devices 
    7. Mobile build tool
 
 ## Like it?
@@ -59,7 +59,6 @@ This is a set of features made specifically for mobile development, with followi
 ## License:
 Major components:
 
-Respond.js: Dual licensed under the MIT or GPL Version 2 licenses 
 Bookmark bubble library: Apache License, Version 2.0 
 Web Storage Portability Layer: Apache License, Version 2.0 
 Modernizr: MIT/BSD license jQuery: MIT/GPL license 
