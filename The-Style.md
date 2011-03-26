@@ -44,7 +44,7 @@ only screen and (min-device-pixel-ratio : 1.5) {
 /* Styles */
 }
 ```
-###Prevent text resize in webkit browser
+###Cross-browser prevent text resize
 ```css
 body {
     -webkit-text-size-adjust: none;
