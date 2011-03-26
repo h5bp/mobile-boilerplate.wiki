@@ -30,8 +30,8 @@ Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 defau
 
 ####Web Server Configuration
 [[Mobile MIME Types]] - make mobile specific files recognizable<br />
-[[Transcoding Prevention]] - prevent transcoders from altering mobile web content
-
+[[Transcoding Prevention]] - prevent transcoders from altering mobile web content<br />
+[[Server side redirection script]] - mobile site redirection script
 
 ##Beyond the Boilerplate
 
