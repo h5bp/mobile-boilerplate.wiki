@@ -1,17 +1,17 @@
-*<a href="http://blogs.msdn.com/b/iemobile/" target="_blank">IE for Windows Phone Team Weblog</a><br />
+<a href="http://blogs.msdn.com/b/iemobile/" target="_blank">IE for Windows Phone Team Weblog</a><br />
 <a href="http://davidbcalhoun.com/" target="_blank">David B. Calhoun - Developer Blog</a> - David Calhoun, frontend engineer working for Yahoo! Mobile team.<br />
 <a href="http://waynepan.com/" target="_blank">Wayne Pan</a> - Wayne Pan, engineer working for Google AdMob<br />
 <a href="http://www.quirksmode.org/mobile/" target="_blank">Quirksmode Mobile</a><br />
 **Gmail for Mobile HTML5 Series:**
 
-* <a href="http://googlecode.blogspot.com/2009/04/gmail-for-mobile-html5-series-using.html" target="_blank">Using AppCache to Launch Offline - Part 1</a>
-* <a href="http://googlecode.blogspot.com/2009/05/gmail-for-mobile-html5-series-part-2.html" target="_blank">Using AppCache to Launch Offline - Part 2</a>
-* <a href="http://googlecode.blogspot.com/2009/05/gmail-for-mobile-html5-series-part-3.html" target="_blank">Using AppCache to Launch Offline - Part 3</a>
-* <a href="http://googlecode.blogspot.com/2009/05/gmail-for-mobile-html5-series-common.html" target="_blank">A Common API for Web Storage</a>
-* <a href="http://googlecode.blogspot.com/2009/06/gmail-for-mobile-html5-series.html" target="_blank">Suggestions for Better Performance</a>
-* <a href="http://googlecode.blogspot.com/2009/06/gmail-for-mobile-html5-series-cache.html" target="_blank">Cache Pattern For Offline HTML5 Web Applications</a>
-* <a href="http://googlecode.blogspot.com/2009/07/gmail-for-mobile-html5-series-using.html" target="_blank">Using Timers Effectively</a>
-* <a href="http://googlecode.blogspot.com/2009/07/gmail-for-mobile-html5-series.html" target="_blank">Autogrowing Textareas</a>
-* <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-reducing.html" target="_blank">Reducing Startup Latency</a>
-* <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-css.html" target="_blank">CSS Transforms and Floaty Bars</a>
-* <a href="ttp://www.slideshare.net/bryanrieger/rethinking-the-mobile-web-by-yiibu" target="_blank">Rethinking the Mobile Web slideshow by yiibu</a>
+1. <a href="http://googlecode.blogspot.com/2009/04/gmail-for-mobile-html5-series-using.html" target="_blank">Using AppCache to Launch Offline - Part 1</a>
+2. <a href="http://googlecode.blogspot.com/2009/05/gmail-for-mobile-html5-series-part-2.html" target="_blank">Using AppCache to Launch Offline - Part 2</a>
+3. <a href="http://googlecode.blogspot.com/2009/05/gmail-for-mobile-html5-series-part-3.html" target="_blank">Using AppCache to Launch Offline - Part 3</a>
+4. <a href="http://googlecode.blogspot.com/2009/05/gmail-for-mobile-html5-series-common.html" target="_blank">A Common API for Web Storage</a>
+5. <a href="http://googlecode.blogspot.com/2009/06/gmail-for-mobile-html5-series.html" target="_blank">Suggestions for Better Performance</a>
+6. <a href="http://googlecode.blogspot.com/2009/06/gmail-for-mobile-html5-series-cache.html" target="_blank">Cache Pattern For Offline HTML5 Web Applications</a>
+7. <a href="http://googlecode.blogspot.com/2009/07/gmail-for-mobile-html5-series-using.html" target="_blank">Using Timers Effectively</a>
+8. <a href="http://googlecode.blogspot.com/2009/07/gmail-for-mobile-html5-series.html" target="_blank">Autogrowing Textareas</a>
+9. <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-reducing.html" target="_blank">Reducing Startup Latency</a>
+10. <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-css.html" target="_blank">CSS Transforms and Floaty Bars</a>
+11. <a href="ttp://www.slideshare.net/bryanrieger/rethinking-the-mobile-web-by-yiibu" target="_blank">Rethinking the Mobile Web slideshow by yiibu</a>
