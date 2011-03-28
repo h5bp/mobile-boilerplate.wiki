@@ -1,8 +1,8 @@
-#Mobile HTML5 Boilerplate Documentation (beta)
+#MBP - Mobile Boilerplate Documentation 
 
-Mobile HTML5 Boilerplate is based on HTML5 Boilerplate, a rock-solid HTML5 default for web developer to quickly start their *mobile* web development. This documentation contains docs specific to the Mobile HTML5 Boilerplate; only mobile specific topics are addressed here. Here is an [[overview of the features within mobile boilerplate|Mobile-Boilerplate-Beta]]. If you previously never used HTML5 Boilerplate before, it's good to have a read of <a href="https://github.com/paulirish/html5-boilerplate/wiki">the wiki under the main project</a>.
+MBP (Mobile Boilerplate) is based on H5BP, a rock-solid HTML5 default for web developer to quickly start their *mobile* web development. This documentation contains docs specific to the MBP; only mobile specific topics are addressed here. Here is an [[overview of the features within mobile boilerplate|Mobile-Boilerplate-Beta]]. If you previously never used HTML5 Boilerplate before, it's good to have a read of <a href="https://github.com/paulirish/html5-boilerplate/wiki">the wiki under the main project</a>.
 
-##Mobile HTML5 Boilerplate
+##MBP
 [[Introduction |Mobile-Boilerplate-Beta]] - a list of all features 
 ####The Basics of Boilerplate
 
