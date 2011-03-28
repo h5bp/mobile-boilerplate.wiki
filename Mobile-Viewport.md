@@ -1,3 +1,5 @@
+Updated doc here: https://docs.google.com/present/view?id=dkx3qtm_22dxsrgcf4
+
 Below are the 6 things that matter to a designer/developer when it comes to mobile viewport, 
 
 ###1. viewport device-width
