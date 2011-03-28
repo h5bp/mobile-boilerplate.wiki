@@ -14,4 +14,4 @@
 8. <a href="http://googlecode.blogspot.com/2009/07/gmail-for-mobile-html5-series.html" target="_blank">Autogrowing Textareas</a><br />
 9. <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-reducing.html" target="_blank">Reducing Startup Latency</a><br />
 10. <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-css.html" target="_blank">CSS Transforms and Floaty Bars</a><br />
-11. <a href="http://www.slideshare.net/bryanrieger/rethinking-the-mobile-web-by-yiibu" target="_blank>Rethinking the Mobile Web slideshow by yiibu</a>
+11. <a href="ttp://www.slideshare.net/bryanrieger/rethinking-the-mobile-web-by-yiibu" target="_blank">Rethinking the Mobile Web slideshow by yiibu</a>
