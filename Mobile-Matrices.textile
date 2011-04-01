@@ -45,6 +45,10 @@ h2. RIM BlackBerry:
 | Tour (9630) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 | Bold (9650, 9700 , 9780) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 
+h3. Nokia:
+
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
+| N900 | Maemo | MicroB | 3.5" (8.89 cm) | 480 × 800 px | 267ppi |
 
 _Note for editors: this page is in textile format (as opposed to the usual markdown format) to allow for easy table formatting_
 
