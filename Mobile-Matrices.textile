@@ -48,7 +48,7 @@ h2. RIM BlackBerry:
 h2. Nokia:
 
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
-| N900 | Maemo | MicroB | 3.5" (8.89 cm) | 480 × 800 px | 267ppi |
+| N900 | Maemo | MicroB (Gecko based) | 3.5" (8.89 cm) | 480 × 800 px | 267ppi |
 
 _Note for editors: this page is in textile format (as opposed to the usual markdown format) to allow for easy table formatting_
 
