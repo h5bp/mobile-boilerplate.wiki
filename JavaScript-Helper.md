@@ -3,7 +3,7 @@ There are a couple of kick-ass functions that help you to improve mobile user ex
 
 ### iPhone Scale Bug Fix
 **Description:** <br />
-MBP.scaleFix is used to fix the iPhone reflow scale bug, read more about it here: http://www.blog.highub.com/mobile-2/a-fix-for-iphone-viewport-scale-bug/<br />
+MBP.scaleFix is used to fix the iPhone reflow scale bug, read more about it here: [a fix for iphone viewport scale bug](http://www.blog.highub.com/mobile-2/a-fix-for-iphone-viewport-scale-bug/)<br />
 **Usage:** <br />
 `MBP.scaleFix();`
 
