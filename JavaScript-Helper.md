@@ -7,7 +7,7 @@ MBP.hideUrlBar is used to hide URL bar at the top of mobile Safari on your iOS. 
 Usage: <br />
 `new MBP.hideUrlBar();`
 
-###Fast Buttons
+###Fast Buttons **(only use this if you only target webkit browsers, we are still testing out cross-browser support)**
 Description: <br />
 MBP.fastButton is used to make instant responsive buttons, 300ms faster to be exact. (It uses touchstart to detect click event.) <br />
 Usage:<br />
