@@ -22,7 +22,7 @@ MBP (Mobile Boilerplate) is based on H5BP (HTML5 Boilerplate), a rock-solid HTML
 [[sitemap.xml]] - mobile sitemap<br />
 
 ####Debugging
-[[Firebug Lite]] - web debugging
+[[Firebug Lite]] - mobile web debugging
 
 ####Tools
 [[Google Analytics For Mobile]] - Google Analytics for low end devices<br />
