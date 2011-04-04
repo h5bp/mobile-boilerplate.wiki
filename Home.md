@@ -10,6 +10,7 @@ MBP (Mobile Boilerplate) is based on H5BP (HTML5 Boilerplate), a rock-solid HTML
 [[The Style]] - a walk through the techniques in the stylesheets<br />
 [[JavaScript Helper]] - a walk through of the kick-ass mobile helper function<br />
 [[Mobile Viewport]] - things you need to know about mobile viewport<br />
+[[Media Queries Polyfill]] - enable cross-browser support for mobile first design<br />
 
 ####Caching
 [[default.manifest]] - iPhone web caching
