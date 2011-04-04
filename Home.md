@@ -13,7 +13,7 @@ MBP (Mobile Boilerplate) is based on H5BP (HTML5 Boilerplate), a rock-solid HTML
 [[Mobile Viewport]] - things you need to know about mobile viewport<br />
 
 ####Caching
-[[default.appcache]] - iPhone web caching
+[[default.appcache]] - mobile web caching
 
 ####Image Directory
 [[Image Directory]] - explore mobile image directory structure<br />
