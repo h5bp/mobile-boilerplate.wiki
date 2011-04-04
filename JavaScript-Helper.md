@@ -1,11 +1,17 @@
 A JavaScript helper is included in the boilerplate with namespace MBP, it's located at js/mylibs/helper.js.
 There are a couple of kick-ass functions that help you to improve mobile user experience. 
 
+### iPhone Scale Bug Fix
+Description: <br />
+MBP.scaleFix is used to fix the iPhone reflow scale bug, read more about it here: http://www.blog.highub.com/mobile-2/a-fix-for-iphone-viewport-scale-bug/<br />
+Usage: <br />
+`MBP.scaleFix();`
+
 ###Hide URL Bar
 Description: <br />
 MBP.hideUrlBar is used to hide URL bar at the top of mobile Safari on your iOS. The reason to have it is because mobile space is limited, this could help you leverage every pixel on the screen to maximize display area.<br />
 Usage: <br />
-`new MBP.hideUrlBar();`
+`MBP.hideUrlBar();`
 
 ###Fast Buttons **(only use this if you only target webkit browsers, we are still testing out cross-browser support)**
 Description: <br />
