@@ -50,6 +50,11 @@ h2. Nokia:
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
 | N900 | Maemo | MicroB (Gecko based) | 3.5" (8.89 cm) | 480 × 800 px | 267ppi |
 
+h2. Kindle:
+
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* | *Color Depth* |
+| Kindle 3 | Linux | WebKit | 6" (15.24 cm) | 600 × 800 px | 167ppi | 16-level grey scale |
+
 _Note for editors: this page is in textile format (as opposed to the usual markdown format) to allow for easy table formatting_
 
 _Some data taken from [[Wikipedia|http://en.wikipedia.org/wiki/List_of_displays_by_pixel_density]] under the [[Creative Commons Attribution-ShareAlike License|http://creativecommons.org/licenses/by-sa/3.0/]]._
