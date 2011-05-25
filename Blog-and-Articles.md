@@ -1,4 +1,4 @@
-<a href="http://code.google.com/mobile/articles/index.html">Google Mobile Developer Products Articles</a>
+<a href="http://code.google.com/mobile/articles/index.html">Google Mobile Developer Products Articles</a><br />
 <a href="http://library.forum.nokia.com/topic/Design_and_User_Experience_Library/GUID-A8DF3EB8-E97C-4DA0-95F6-F464ECC995BC_cover.html">Nokia Design and User Experience Library v2.1</a><br />
 <a href="http://blogs.msdn.com/b/iemobile/" target="_blank">IE for Windows Phone Team Weblog</a><br />
 <a href="http://davidbcalhoun.com/" target="_blank">David B. Calhoun - Developer Blog</a> - David Calhoun, frontend engineer working for Yahoo! Mobile team.<br />
