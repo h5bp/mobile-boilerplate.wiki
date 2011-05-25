@@ -1,4 +1,4 @@
-<a href="http://library.forum.nokia.com/topic/Design_and_User_Experience_Library/GUID-A8DF3EB8-E97C-4DA0-95F6-F464ECC995BC_cover.html">Design and User Experience Library v2.1</a>
+<a href="http://library.forum.nokia.com/topic/Design_and_User_Experience_Library/GUID-A8DF3EB8-E97C-4DA0-95F6-F464ECC995BC_cover.html">Design and User Experience Library v2.1</a><br />
 <a href="http://blogs.msdn.com/b/iemobile/" target="_blank">IE for Windows Phone Team Weblog</a><br />
 <a href="http://davidbcalhoun.com/" target="_blank">David B. Calhoun - Developer Blog</a> - David Calhoun, frontend engineer working for Yahoo! Mobile team.<br />
 <a href="http://www.quirksmode.org/mobile/" target="_blank">Quirksmode Mobile</a><br /><br />
