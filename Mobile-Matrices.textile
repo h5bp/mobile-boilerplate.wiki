@@ -32,6 +32,7 @@ h2. Motorola:
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
 | Droid | Android | Webkit-based | 3.7" (9.4 cm) | 854 x 480 px | 265 ppi |
 | Droid X | Android | Webkit-based | 4.3" (10.9cm) | 854 x 480 px | 228 dpi |
+| Xoom | Android | Webkit-based | 10.1" (26cm) | 1280 × 800 px | 150ppi |
 
 h2. Palm:
 
@@ -44,6 +45,7 @@ h2. RIM BlackBerry:
 | Curve (8900) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 | Tour (9630) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 | Bold (9650, 9700 , 9780) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
+| PlayBook | BlackBerry OS | Webkit | 7" (17.78 cm) | 1024 × 600 px | 169.3ppi |
 
 h2. Nokia:
 
