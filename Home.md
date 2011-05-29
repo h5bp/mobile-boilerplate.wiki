@@ -40,8 +40,8 @@ hottest mobile performance tools ALIVE - help with your mobile debugging, perfor
 ###[[Official Documentations]]
 it may cause you a bit of hair loss when reading these documentations, but if you are the kind of guy who WANTS TO KNOW EVERYTHING, go get them!
 ###[[Blog and Articles]]<br />
-mobile blogs and articles that RAWKS
+mobile blogs and articles that RAWKS - learn mobile development from some of the thought leaders
 ###[[Mobile Matrices]]<br />
-a darn handy mobile matrices sheet for your reference
+a darn handy mobile mobile browser specs sheet for your reference
 ###[[Books]]<br />
 some free, some commercial, learn mobile development in the old-school way
