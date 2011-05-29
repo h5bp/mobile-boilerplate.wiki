@@ -19,3 +19,10 @@
 * <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-reducing.html" target="_blank">Reducing Startup Latency</a>
 * <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-css.html" target="_blank">CSS Transforms and Floaty Bars</a>
 * <a href="http://www.slideshare.net/bryanrieger/rethinking-the-mobile-web-by-yiibu" target="_blank">Rethinking the Mobile Web slideshow by yiibu</a>
+
+**Google I/O Mobile Web Series:**<br />
+<a href="http://www.google.com/events/io/2011/sessions/html5-versus-android-apps-or-web-for-mobile-development.html" target="_blank">HTML5 versus Android: Apps or Web for Mobile Development?</a><br />
+<a href="http://www.google.com/events/io/2011/sessions/mobile-web-development-from-zero-to-hero.html" target="_blank">Mobile Web Development: From Zero to Hero</a><br />
+<a href="http://www.google.com/events/io/2011/sessions/designing-maps-applications-for-usability-on-mobile-and-desktop.html" target="_blank">Designing Maps Applications for Usability on Mobile and Desktop</a><br />
+<a href="http://www.google.com/events/io/2011/sessions/use-page-speed-to-optimize-your-web-site-for-mobile.html" target="_blank">Use Page Speed to Optimize Your Web Site For Mobile</a><br />
+<a href="http://www.google.com/events/io/2011/sessions/dont-just-build-a-mobile-app-build-a-business.html" target="_blank">Don’t just build a mobile app. Build a business.</a><br />
