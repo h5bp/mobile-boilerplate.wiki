@@ -36,7 +36,12 @@ MBP (Mobile Boilerplate) is based on H5BP (HTML5 Boilerplate), a rock-solid HTML
 
 ##Beyond the Boilerplate
 ###[[Mobile Performance Tools]]<br />
-###[[Mobile Matrices]]<br />
-###[[Blog and Articles]]<br />
-###[[Books]]<br />
+hottest mobile performance tools ALIVE - help with your mobile debugging, performance analysis
 ###[[Official Documentations]]
+it may cause you a bit of hair loss when reading these documentations, but if you are the kind of guy who WANTS TO KNOW EVERYTHING, go get them!
+###[[Blog and Articles]]<br />
+mobile blogs and articles that RAWKS
+###[[Mobile Matrices]]<br />
+a darn handy mobile matrices sheet for your reference
+###[[Books]]<br />
+some free, some commercial, learn mobile development in the old-school way
