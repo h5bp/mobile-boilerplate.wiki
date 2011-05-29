@@ -35,8 +35,8 @@ MBP (Mobile Boilerplate) is based on H5BP (HTML5 Boilerplate), a rock-solid HTML
 [[Server side redirection script]] - mobile site redirection script
 
 ##Beyond the Boilerplate
-[[Mobile Performance Tools]]<br />
-[[Mobile Matrices]]<br />
-[[Blog and Articles]]<br />
-[[Books]]<br />
-[[Official Documentations]]
+###[[Mobile Performance Tools]]<br />
+###[[Mobile Matrices]]<br />
+###[[Blog and Articles]]<br />
+###[[Books]]<br />
+###[[Official Documentations]]
