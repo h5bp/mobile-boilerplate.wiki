@@ -1,4 +1,4 @@
-## Mobile development tools for the working class 
+h2. Mobile development tools for the working class 
 
 | *Model* | *Official* | *Platform* | *Type* | *Browser testing* | *Compatibility* |
 | <a href="https://developer.apple.com/devcenter/ios/index.action#downloads" target="_blank">Apple iOS</a> | Official | iOS | Simulator | Safari | Mac |
