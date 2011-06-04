@@ -43,5 +43,7 @@ it may cause you a bit of hair loss when reading these documentations, but if yo
 mobile blogs and articles that RAWKS - learn mobile development from captains of industry and individual thought leaders
 ###[[Mobile Matrices]]<br />
 a darn handy mobile mobile browser specs sheet for your reference
+###[[Mobile Emulators & Simulators]]<br />
+mobile development tools for the working class
 ###[[Books]]<br />
 some free, some commercial, learn mobile development in the old-school way
