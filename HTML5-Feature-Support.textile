@@ -1,0 +1,2 @@
+| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *Blackberry* | *Nokia* | *IE* | *HP* |
+| Audio | yes | yes | yes | yes | n/a | no | no | no | no | n/a |
