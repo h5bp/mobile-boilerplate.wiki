@@ -1,5 +1,5 @@
-| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *Blackberry* | *Nokia* | *IE* | *HP* |
-| Audio | Y | Y | Y | Y | Y | N | N | N | N | n/a |
-| localstorage | Y(2.0+) | Y(2.0+) | Y | Y | Y | N | N | N | N | n/a |
-| websqldatabase | Y(2.0+) | Y(2.0+) | Y | Y | Y | N | N | N | N | n/a |
-| indexeddb | Y(2.0+) | N | N | N | N | N | N | N | N | n/a |
+| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *Blackberry* | *Nokia* | *IE* | *webOS* |
+| audio | Y | Y | Y | Y | Y | N | N | N | N | Y |
+| localstorage | Y(2.0+) | Y(2.0+) | Y | Y | Y | N | N | N | N | Y |
+| websqldatabase | Y(2.0+) | Y(2.0+) | Y | Y | Y | N | N | N | N | Y |
+| indexeddb | Y(2.0+) | N | N | N | N | N | N | N | N | N |
