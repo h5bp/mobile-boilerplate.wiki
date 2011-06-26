@@ -1,33 +1,28 @@
-h2. CLASS: OFFLINE & STORAGE
 
-| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| appcache | yes<br />3.2+ | yes<br />2.1+ | yes | yes | yes | no |  | no |  | yes | yes |
-| localstorage | yes<br />2.0+ | yes<br />2.0+ | yes | yes | yes | no |  |  | no | yes | yes |
-| sessionstorage | yes<br />2.0+ | yes<br />2.0+ | yes | yes | yes | no |  |  | no | yes | yes |
-| websqldatabase | yes<br />2.0+ | yes<br />2.0+ | yes | yes | yes | no |  |  | no | yes | no |
-| indexeddb | yes<br />2.0+ | no | no | no | no | no |  |  | no | no | no |
-
-h2. CLASS: MULTIMEDIA
-
-| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| audio | yes<br />4.0+ | yes<br />2.3+ | yes | yes | yes | no | yes<br />5.0+ | no | no | yes | yes |
-| video | yes<br />4.0+ | yes<br />2.3+ | yes | yes | yes | no | yes<br />5.0+ | no | no | yes | yes |
-
-h2. CLASS: 3D, GRAPHICS & EFFECTS
-
-| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| svg | yes | no | no | yes | no | yes |  | no |  | no | yes |
-| inlinesvg | yes<br />5.0+ | no | no | no | no | no |  | no |  | no | yes |
-| canvas | yes | yes<br />2.1+ | yes | yes | yes | no |  | yes<br />5.2+ |  | yes | yes |
-| canvastext | yes | yes<br />2.1+ | yes | yes | yes | no |  | yes<br />5.2+ |  | yes | yes |
-| webgl | yes | no | no | no | no | no |  | no |  | no | yes |
-
-h2. CLASS: PERFORMANCE & INTEGRATION
-
-| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| webworkers | yes<br />5.0+ | no | no | yes | no | no | yes | no | no | no | yes |
-
-h2. Others
-
-| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| history | yes<br />4.2+ | yes | yes | no | yes | no |  |  | no | no | yes |
+|_\12. CLASS: OFFLINE & STORAGE|
+| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| appcache | Y ^3.2+^ | Y ^3.2+^ | Y | Y | Y | N |  | N |  | Y | Y |
+| localstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | N | N |
+| sessionstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | Y | Y |
+| websqldatabase | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | Y | N |
+| indexeddb | Y ^2.0+^ | N | N | N | N | N |  |  | N | N | N |
+|_\12. |
+|_\12. CLASS: MULTIMEDIA|
+| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| audio | Y ^4.0+^ | Y ^2.3+^ | Y | Y | Y | N | Y ^5.0+^ | N | N | Y | Y |
+| video | Y ^4.0+^ | Y ^2.3+^ | Y | Y | Y | N | Y ^5.0+^ | N | N | Y | Y |
+|_\12. CLASS: 3D, GRAPHICS & EFFECTS|
+| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| svg | Y | N | N | Y | N | Y |  | N |  | N | Y |
+| inlinesvg | Y ^5.0+^ | N | N | N | N | N |  | N |  | N | Y |
+| canvas | Y | Y ^2.1+^ | Y | Y | Y | N |  | Y ^5.2+^ |  | Y | Y |
+| canvastext | Y | Y ^2.1+^ | Y | Y | Y | N |  | Y ^5.2+^ |  | Y | Y |
+| webgl | Y | N | N | N | N | N |  | N |  | N | Y |
+| 3dtransforms| Y ^3.2+^ | N | N | N | N | N | N | N | N |  | N |
+|_\12. CLASS: PERFORMANCE & INTEGRATION|
+| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| webworkers | Y ^5.0+^ | N | N | Y | N | N | Y | N | N | N | Y |
+|_\12. |
+|_\12. Others|
+| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| history | Y ^4.2+^ | Y | Y | N | Y | N |  |  | N | N | Y |
