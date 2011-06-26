@@ -1,6 +1,15 @@
 | *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
-| audio | Y | Y | Y | Y | Y | N | N | N | N | Y | Y |
-| localstorage | Y(2.0+) | Y(2.0+) | Y | Y | Y | N | N | N | N | Y | Y |
-| websqldatabase | Y(2.0+) | Y(2.0+) | Y | Y | Y | N | N | N | N | Y | N |
-| indexeddb | Y(2.0+) | N | N | N | N | N | N | N | N | N | N |
-| history | Y(4.2.1+) | Y | Y | N | Y | N | N | N | N | N | Y |
+| audio | Y | Y | Y | Y | Y | N | Y | N | N | Y | Y |
+| localstorage | Y(2.0+) | Y(2.0+) | Y | Y | Y | N |  |  | N | Y | Y |
+| websqldatabase | Y(2.0+) | Y(2.0+) | Y | Y | Y | N |  |  | N | Y | N |
+| indexeddb | Y(2.0+) | N | N | N | N | N |  |  | N | N | N |
+| history | Y(4.2.1+) | Y | Y | N | Y | N |  |  | N | N | Y |
+
+h2. CLASS: 3D, GRAPHICS & EFFECTS
+
+| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
+| svg | Y | N | N | Y | N | Y |  |  |  |  | Y |
+| inlinesvg | Y (5.0+) | N | N | N | N | N |  |  |  |  | Y |
+| canvas | Y | Y | Y | Y | Y | N |  |  |  |  | Y |
+| canvastext | Y | Y | Y | Y | Y | N |  |  |  |  | Y |
+| webgl | Y | N | N | N | N | N |  |  |  |  | Y |
