@@ -1,3 +1,5 @@
+*How to contribute?*
+If you want to help with testing, simple render <a href="http://modernizr.github.com/Modernizr/test/index.html">HTML5 test page</a> on your mobile device and fill the blank test result below. Sharing is caring ♥
 
 |_\12. CLASS: OFFLINE & STORAGE|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
