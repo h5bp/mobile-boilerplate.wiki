@@ -1,15 +1,15 @@
-| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
-| audio | Y | Y | Y | Y | Y | N | Y | N | N | Y | Y |
-| localstorage | Y(2.0+) | Y(2.0+) | Y | Y | Y | N |  |  | N | Y | Y |
-| websqldatabase | Y(2.0+) | Y(2.0+) | Y | Y | Y | N |  |  | N | Y | N |
-| indexeddb | Y(2.0+) | N | N | N | N | N |  |  | N | N | N |
-| history | Y(4.2+) | Y | Y | N | Y | N |  |  | N | N | Y |
+| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
+| audio | yes | yes | yes | yes | yes | no | yes | no | no | yes | yes |
+| localstorage | yes<br />2.0+ | yes<br />2.0+ | yes | yes | yes | no |  |  | no | yes | yes |
+| websqldatabase | yes<br />2.0+ | yes<br />2.0+ | yes | yes | yes | no |  |  | no | yes | no |
+| indexeddb | yes<br />2.0+ | no | no | no | no | no |  |  | no | no | no |
+| history | yes<br />4.2+ | yes | yes | no | yes | no |  |  | no | no | yes |
 
 h2. CLASS: 3D, GRAPHICS & EFFECTS
 
-| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
-| svg | Y | N | N | Y | N | Y |  | N |  | N | Y |
-| inlinesvg | Y(5.0+) | N | N | N | N | N |  | N |  | N | Y |
-| canvas | Y | Y(2.1+) | Y | Y | Y | N |  | Y(5.2+) |  | Y | Y |
-| canvastext | Y | Y(2.1+) | Y | Y | Y | N |  | Y(5.2+) |  | Y | Y |
-| webgl | Y | N | N | N | N | N |  | N |  | N | Y |
+| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
+| svg | yes | no | no | yes | no | yes |  | no |  | no | yes |
+| inlinesvg | yes<br />5.0+ | no | no | no | no | no |  | no |  | no | yes |
+| canvas | yes | yes<br />2.1+ | yes | yes | yes | no |  | yes<br />5.2+ |  | yes | yes |
+| canvastext | yes | yes<br />2.1+ | yes | yes | yes | no |  | yes<br />5.2+ |  | yes | yes |
+| webgl | yes | no | no | no | no | no |  | no |  | no | yes |
