@@ -1,9 +1,15 @@
+h2. CLASS: OFFLINE & STORAGE
+
 | *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| audio | yes | yes | yes | yes | yes | no | yes | no | no | yes | yes |
 | localstorage | yes<br />2.0+ | yes<br />2.0+ | yes | yes | yes | no |  |  | no | yes | yes |
 | websqldatabase | yes<br />2.0+ | yes<br />2.0+ | yes | yes | yes | no |  |  | no | yes | no |
 | indexeddb | yes<br />2.0+ | no | no | no | no | no |  |  | no | no | no |
-| history | yes<br />4.2+ | yes | yes | no | yes | no |  |  | no | no | yes |
+
+h2. CLASS: MULTIMEDIA
+
+| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| audio | yes | yes | yes | yes | yes | no | yes<br />5.0+ | no | no | yes | yes |
+| video | yes | yes | yes | yes | yes | no | yes<br />5.0+ | no | no | yes | yes |
 
 h2. CLASS: 3D, GRAPHICS & EFFECTS
 
@@ -13,3 +19,8 @@ h2. CLASS: 3D, GRAPHICS & EFFECTS
 | canvas | yes | yes<br />2.1+ | yes | yes | yes | no |  | yes<br />5.2+ |  | yes | yes |
 | canvastext | yes | yes<br />2.1+ | yes | yes | yes | no |  | yes<br />5.2+ |  | yes | yes |
 | webgl | yes | no | no | no | no | no |  | no |  | no | yes |
+
+h2. Others
+
+| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| history | yes<br />4.2+ | yes | yes | no | yes | no |  |  | no | no | yes |
