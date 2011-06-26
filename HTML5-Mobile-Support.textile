@@ -1,6 +1,9 @@
 *How to contribute?*
 If you want to help with testing, simple render <a href="http://modernizr.github.com/Modernizr/test/index.html" target="_blank">HTML5 test page</a> on your mobile device and fill the blank test result below. Sharing is caring ♥
 
+*Feedback?*
+If you have an issue/feedback with any data, just update with a small message explain the change; or if not sure, <a href="https://github.com/shichuan/mobile-html5-boilerplate/issues">raise an issue</a>.
+
 |_\12. CLASS: OFFLINE & STORAGE|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | appcache | Y ^3.2+^ | Y ^3.2+^ | Y | Y | Y | N |  | N |  | Y | Y |
@@ -11,8 +14,8 @@ If you want to help with testing, simple render <a href="http://modernizr.github
 |_\12. |
 |_\12. CLASS: MULTIMEDIA|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| audio | Y ^4.0+^ | Y ^2.3+^ | Y | Y | Y | N | Y ^5.0+^ | N | N | Y | Y |
-| video | Y ^4.0+^ | Y ^2.3+^ | Y | Y | Y | N | Y ^5.0+^ | N | N | Y | Y |
+| audio | Y | Y ^2.3+^ | Y | Y | Y | N | Y ^5.0+^ | N | N | Y | Y |
+| video | Y | Y ^2.3+^ | Y | Y | Y | N | Y ^5.0+^ | N | N | Y | Y |
 |_\12. CLASS: 3D, GRAPHICS & EFFECTS|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | svg | Y | N | N | Y | N | Y |  | N |  | N | Y |
