@@ -1,4 +1,4 @@
-| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
+| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
 | audio | Y | Y | Y | Y | Y | N | Y | N | N | Y | Y |
 | localstorage | Y(2.0+) | Y(2.0+) | Y | Y | Y | N |  |  | N | Y | Y |
 | websqldatabase | Y(2.0+) | Y(2.0+) | Y | Y | Y | N |  |  | N | Y | N |
@@ -7,7 +7,7 @@
 
 h2. CLASS: 3D, GRAPHICS & EFFECTS
 
-| *Feature/Browser* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
+| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
 | svg | Y | N | N | Y | N | Y |  |  |  |  | Y |
 | inlinesvg | Y (5.0+) | N | N | N | N | N |  |  |  |  | Y |
 | canvas | Y | Y | Y | Y | Y | N |  |  |  |  | Y |
