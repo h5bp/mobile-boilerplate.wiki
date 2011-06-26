@@ -8,8 +8,8 @@
 h2. CLASS: 3D, GRAPHICS & EFFECTS
 
 | *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Nokia* | *IE* | *webOS* | *FF* |
-| svg | Y | N | N | Y | N | Y |  |  |  |  | Y |
-| inlinesvg | Y (5.0+) | N | N | N | N | N |  |  |  |  | Y |
-| canvas | Y | Y | Y | Y | Y | N |  |  |  |  | Y |
-| canvastext | Y | Y | Y | Y | Y | N |  |  |  |  | Y |
-| webgl | Y | N | N | N | N | N |  |  |  |  | Y |
+| svg | Y | N | N | Y | N | Y |  | N |  | N | Y |
+| inlinesvg | Y(5.0+) | N | N | N | N | N |  | N |  | N | Y |
+| canvas | Y | Y | Y | Y | Y | N |  | Y(5.2+) |  | Y | Y |
+| canvastext | Y | Y | Y | Y | Y | N |  | Y(5.2+) |  | Y | Y |
+| webgl | Y | N | N | N | N | N |  | N |  | N | Y |
