@@ -17,6 +17,7 @@ If you have an issue/feedback with any data, just update with a small message ex
 | geolocation | Y ^3.2+^ | Y ^2.1+^ |  |  |  |  |  |  |  |  |  |
 | devicemotion | Y |  |  |  |  |  |  |  |  |  |  |
 | deviceorientation | Y |  |  |  |  |  |  |  |  |  |  |
+|_\12. |
 |_\12. CLASS: 3D, GRAPHICS & EFFECTS|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | svg | Y | N | N | Y | N | Y |  | N |  | N | Y |
