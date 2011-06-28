@@ -5,7 +5,7 @@ If you want to help with testing, simple render <a href="http://modernizr.github
 If you have an issue/feedback with any data, just update with a small message explain the change; or if not sure, <a href="https://github.com/shichuan/mobile-html5-boilerplate/issues">raise an issue</a>.
 
 |_\12. CLASS: OFFLINE & STORAGE|
-| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | appcache | Y ^3.2+^ | Y ^3.2+^ | Y | Y | Y | N |  | N |  | Y | Y |
 | localstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | N | N |
 | sessionstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | Y | Y |
@@ -13,13 +13,13 @@ If you have an issue/feedback with any data, just update with a small message ex
 | indexeddb | Y ^2.0+^ | N | N | N | N | N |  |  | N | N | N |
 |_\12. |
 |_\12. CLASS: DEVICE ACCESS|
-| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | geolocation | Y ^3.2+^ | Y ^2.1+^ |  |  |  |  |  |  |  |  |  |
 | devicemotion | Y |  |  |  |  |  |  |  |  |  |  |
 | deviceorientation | Y |  |  |  |  |  |  |  |  |  |  |
 |_\12. |
 |_\12. CLASS: 3D, GRAPHICS & EFFECTS|
-| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | svg | Y | N | N | Y | N | Y |  | N |  | N | Y |
 | inlinesvg | Y ^5.0+^ | N | N | N | N | N |  | N |  | N | Y |
 | canvas | Y | Y ^2.1+^ | Y | Y | Y | N |  | Y ^5.2+^ |  | Y | Y |
@@ -27,9 +27,9 @@ If you have an issue/feedback with any data, just update with a small message ex
 | webgl | Y | N | N | N | N | N |  | N |  | N | Y |
 | 3dtransforms| Y ^3.2+^ | N | N | N | N | N | N | N | N |  | N |
 |_\12. CLASS: PERFORMANCE & INTEGRATION|
-| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | webworkers | Y ^5.0+^ | N | N | Y | N | N | Y | N | N | N | Y |
 |_\12. |
 |_\12. Others|
-| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Samsung* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | history | Y ^4.2+^ | Y | Y | N | Y | N |  |  | N | N | Y |
