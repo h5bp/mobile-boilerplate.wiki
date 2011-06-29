@@ -53,17 +53,17 @@ Mobile Internet Explorer allows us to activate ClearType technology for smoothin
 ```html
 <meta name="apple-mobile-web-app-capable" content="yes">
 ```
-Make web page to run in full screen mode when launched from home screen icon, hide address bar and component bar at the browser top and bottom
+Makes web page to run in full screen mode when launched from home screen icon, hides address bar and component bar at the browser top and bottom
 
 ```html
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 ```
-styles the bar at the top of browser
+Styles the bar at the top of browser
 
 ```html
 <link rel="apple-touch-startup-image" href="img/l/splash.png">
 ```
-a slpash image at used when the page is loading
+Specifies a splash image to use when the page is loading
 
 ###More tags for your 'head'
 ```html
