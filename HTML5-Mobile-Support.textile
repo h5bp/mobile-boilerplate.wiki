@@ -10,7 +10,7 @@ If you have an issue/feedback with any data, just update with a small message ex
 | localstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | N | N |
 | sessionstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | Y | Y |
 | websqldatabase | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | Y | N |
-| indexeddb | Y ^2.0+^ | N | N | N | N | N |  |  | N | N | N |
+| indexeddb | N | N | N | N | N | N |  |  | N | N | N |
 |_\12. |
 |_\12. CLASS: DEVICE ACCESS|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
