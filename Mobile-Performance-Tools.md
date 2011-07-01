@@ -1,4 +1,3 @@
-##★HOTTEST MOBILE PERFORMANCE TOOLS ALIVE 2011★
 <a href="http://mobile.httparchive.org/" target="_blank">HTTP Archive Mobile</a><br />
 a permanent repository for mobile performance data<br />
 ***
