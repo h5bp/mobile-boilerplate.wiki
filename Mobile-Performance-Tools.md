@@ -21,3 +21,6 @@ Blaze is an online service used to increase website speed by optimizing Front En
 ***
 <a href="http://jdrop.org/" target="_blank">Jdrop</a><br />
 Jdrop provides a place to store JSON data in the cloud. The initial application is for storing performance data gathered from mobile devices.
+***
+<a href="http://www.socketbug.com/" target="_blank">Socketbug</a><br />
+Socketbug is a Remote Debugging Utility which allows you to use modern browsers (both mobile and desktop) to work together to allow you to remotely debug you mobile web applications.
