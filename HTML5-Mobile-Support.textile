@@ -30,6 +30,18 @@ If you have an issue/feedback with any data, just update with a small message ex
 | *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | webworkers | Y ^5.0+^ | N | N | Y | N | N | Y | N | N | N | Y |
 |_\12. |
+|_\12. Form input{}|
+| *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
+| autocomplete |  |  |  |  |  |  |  |  |  |  |  |
+| autofocus |  |  |  |  |  |  |  |  |  |  |  |
+| list |  |  |  |  |  |  |  |  |  |  |  |
+| placeholder |  |  |  |  |  |  |  |  |  |  |  |
+| max |  |  |  |  |  |  |  |  |  |  |  |
+| min |  |  |  |  |  |  |  |  |  |  |  |
+| multiple |  |  |  |  |  |  |  |  |  |  |  |
+| pattern |  |  |  |  |  |  |  |  |  |  |  |
+| required |  |  |  |  |  |  |  |  |  |  |  |
+| step |  |  |  |  |  |  |  |  |  |  |  |
 |_\12. Others|
 | *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | history | Y ^4.2+^ | Y | Y | N | Y | N |  |  | N | N | Y |
