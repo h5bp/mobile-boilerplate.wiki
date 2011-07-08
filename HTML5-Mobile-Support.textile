@@ -1,8 +1,4 @@
-*How to contribute?*
-If you want to help with testing, simple render <a href="http://modernizr.github.com/Modernizr/test/index.html" target="_blank">HTML5 test page</a> on your mobile device and fill the blank test result below. Sharing is caring ♥
-
-*Feedback?*
-If you have an issue/feedback with any data, just update with a small message explain the change; or if not sure, <a href="https://github.com/shichuan/mobile-html5-boilerplate/issues">raise an issue</a>.
+Mobile HTML5 features support 
 
 |_\12. CLASS: OFFLINE & STORAGE|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
@@ -45,3 +41,10 @@ If you have an issue/feedback with any data, just update with a small message ex
 |_\12. Others|
 | *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | history | Y ^4.2+^ | Y | Y | N | Y | N |  |  | N | N | Y |
+
+
+*How to contribute?*
+If you want to help with testing, simple render <a href="http://modernizr.github.com/Modernizr/test/index.html" target="_blank">HTML5 test page</a> on your mobile device and fill the blank test result below. Sharing is caring ♥
+
+*Feedback?*
+If you have an issue/feedback with any data, just update with a small message explain the change; or if not sure, <a href="https://github.com/shichuan/mobile-html5-boilerplate/issues">raise an issue</a>.
