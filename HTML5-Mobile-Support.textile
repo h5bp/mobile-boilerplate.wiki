@@ -11,8 +11,8 @@ Mobile HTML5 features support
 |_\12. CLASS: DEVICE ACCESS|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | geolocation | Y ^3.2+^ | Y ^2.1+^ |  |  |  |  |  |  |  |  |  |
-| devicemotion | Y |  |  |  |  |  |  |  |  |  |  |
-| deviceorientation | Y |  |  |  |  |  |  |  |  |  |  |
+| devicemotion | Y | N |  |  |  |  |  |  |  |  |  |
+| deviceorientation | Y | N |  |  |  |  |  |  |  |  |  |
 |_\12. |
 |_\12. CLASS: 3D, GRAPHICS & EFFECTS|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
