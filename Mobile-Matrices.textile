@@ -38,7 +38,7 @@ h2. Samsung:
 
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
 | Galaxy S | Android 2.2.1-2.3.4 | Webkit-based | 4.0 in (10.2 cm)  | 800 × 480 px | 233 ppi |
-| Galaxy S 2 | Android 2.3.3 | Chrome (V8 JavaScript engine) | 10.8 cm (4.27 in) | 800 × 480 px | 218 ppi |
+| Galaxy S II | Android 2.3.3 | Chrome (V8 JavaScript engine) | 4.27 in (10.8 cm) | 800 × 480 px | 218 ppi |
 
 h2. Palm:
 
