@@ -7,7 +7,7 @@ AddType application/x-bb-appworld      bbaw
 AddType text/vnd.rim.location.xloc     xloc
 
 # nokia types - http://bit.ly/eAggwy
-# http://wiki.forum.nokia.com/index.php/How_to_enable_OTA_(Over_The_Air)_SIS_install_from_your_website
+# http://www.developer.nokia.com/Community/Wiki/How_to_enable_OTA_(Over_The_Air)_SIS_install_from_your_website
 AddType application/octet-stream 	   		sisx
 AddType application/vnd.symbian.install 	sis
 
