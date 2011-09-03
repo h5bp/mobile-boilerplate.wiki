@@ -25,6 +25,7 @@ h2. HTC:
 | HTC HD2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 4.3" (10.9cm) | 480 x 800 px | 217ppi |
 | HTC Evo | Android 2.2 | - | 4.3" (10.9cm) | 480 x 800 px | 217ppi |
 | HTC Desire | Android 2.1-2.2 | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
+| HTC Desire HD | Android 2.2-2.3.3 | - | 4.3" (10.9 cm) | 480 x 800 px | 218ppi |
 | Droid Incredible | Android 2.1-2.2 | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
 
 h2. Motorola:
