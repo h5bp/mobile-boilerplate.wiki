@@ -2,25 +2,25 @@ Mobile HTML5 features support
 
 |_\12. CLASS: OFFLINE & STORAGE|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| appcache | Y ^3.2+^ | Y ^3.2+^ | Y | Y | Y | N |  | N |  | Y | Y |
-| localstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | N | N |
-| sessionstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | Y | Y |
+| appcache | Y ^3.2+^ | Y ^3.2+^ | Y | Y | Y | N |  | N | N | Y | Y |
+| localstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | Y | N | N |
+| sessionstorage | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | Y | Y | Y |
 | websqldatabase | Y ^2.0+^ | Y ^2.0+^ | Y | Y | Y | N |  |  | N | Y | N |
 | indexeddb | N | N | N | N | N | N |  |  | N | N | N |
 |_\12. |
 |_\12. CLASS: DEVICE ACCESS|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| geolocation | Y ^3.2+^ | Y ^2.1+^ |  |  |  |  |  |  |  |  |  |
+| geolocation | Y ^3.2+^ | Y ^2.1+^ |  |  |  |  |  |  | Y |  |  |
 | devicemotion | Y | N |  |  |  |  |  |  |  |  |  |
 | deviceorientation | Y | N |  |  |  |  |  |  |  |  |  |
 |_\12. |
 |_\12. CLASS: 3D, GRAPHICS & EFFECTS|
 | *Feature/OS* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| svg | Y | N | N | Y | N | Y |  | N |  | N | Y |
-| inlinesvg | Y ^5.0+^ | N | N | N | N | N |  | N |  | N | Y |
-| canvas | Y | Y ^2.1+^ | Y | Y | Y | N |  | Y ^5.2+^ |  | Y | Y |
-| canvastext | Y | Y ^2.1+^ | Y | Y | Y | N |  | Y ^5.2+^ |  | Y | Y |
-| webgl | Y | N | N | N | N | N |  | N |  | N | Y |
+| svg | Y | N | N | Y | N | Y |  | N | Y | N | Y |
+| inlinesvg | Y ^5.0+^ | N | N | N | N | N |  | N | Y | N | Y |
+| canvas | Y | Y ^2.1+^ | Y | Y | Y | N |  | Y ^5.2+^ | Y | Y | Y |
+| canvastext | Y | Y ^2.1+^ | Y | Y | Y | N |  | Y ^5.2+^ | Y | Y | Y |
+| webgl | Y | N | N | N | N | N |  | N | N | N | Y |
 | 3dtransforms| Y ^3.2+^ | N | N | N | N | N | N | N | N |  | N |
 |_\12. CLASS: PERFORMANCE & INTEGRATION|
 | *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
@@ -28,16 +28,16 @@ Mobile HTML5 features support
 |_\12. |
 |_\12. Form input{}|
 | *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
-| autocomplete |  |  |  |  |  |  |  |  |  |  |  |
-| autofocus |  |  |  |  |  |  |  |  |  |  |  |
-| list |  |  |  |  |  |  |  |  |  |  |  |
-| placeholder |  |  |  |  |  |  |  |  |  |  |  |
-| max |  |  |  |  |  |  |  |  |  |  |  |
-| min |  |  |  |  |  |  |  |  |  |  |  |
-| multiple |  |  |  |  |  |  |  |  |  |  |  |
-| pattern |  |  |  |  |  |  |  |  |  |  |  |
-| required |  |  |  |  |  |  |  |  |  |  |  |
-| step |  |  |  |  |  |  |  |  |  |  |  |
+| autocomplete |  |  |  |  |  |  |  |  | N |  |  |
+| autofocus |  |  |  |  |  |  |  |  | N |  |  |
+| list |  |  |  |  |  |  |  |  | N |  |  |
+| placeholder |  |  |  |  |  |  |  |  | N |  |  |
+| max |  |  |  |  |  |  |  |  | N |  |  |
+| min |  |  |  |  |  |  |  |  | N |  |  |
+| multiple |  |  |  |  |  |  |  |  | N |  |  |
+| pattern |  |  |  |  |  |  |  |  | N |  |  |
+| required |  |  |  |  |  |  |  |  | N |  |  |
+| step |  |  |  |  |  |  |  |  | N |  |  |
 |_\12. Others|
 | *Feature* | *iOS* | *Android* | *NetFront* | *Opera* | *Dolphin* | *UCWEB* | *BB* | *Symbian* | *IE* | *webOS* | *FF* |
 | history | Y ^4.2+^ | Y | Y | N | Y | N |  |  | N | N | Y |
