@@ -9,7 +9,7 @@ MBP.scaleFix is used to fix the iPhone reflow scale bug, read more about it here
 
 ###Hide URL Bar
 **Description:** <br />
-MBP.hideUrlBar is used to hide URL bar at the top of mobile Safari on your iOS. The reason to have it is because mobile space is limited, this could help you leverage every pixel on the screen to maximize display area.<br />
+MBP.hideUrlBar is used to hide the URL bar at the top of mobile Safari on your iOS. Mobile space is limited and this helps to leverage every pixel on the screen to maximize display area.<br />
 **Usage:** <br />
 `MBP.hideUrlBar();`
 
