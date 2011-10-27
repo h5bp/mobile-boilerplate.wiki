@@ -54,7 +54,7 @@ This is a set of features made specifically for mobile development, with followi
 
 ## Like it?
 
-# [[Read the full documentation|https://github.com/shichuan/mobile-html5-boilerplate/wiki]]
+# [[Read the full documentation|https://github.com/h5bp/mobile-boilerplate/wiki]]
 
 ## License:
 Major components:
