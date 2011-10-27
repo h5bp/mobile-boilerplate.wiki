@@ -1,6 +1,6 @@
 Mobile Boilerplate [[http://html5boilerplate.com/mobile]]
 
-### <a href="https://github.com/shichuan/mobile-html5-boilerplate/zipball/master">Download Now!</a> v1.0 (codename Secret Diary)
+### <a href="https://github.com/h5bp/mobile-boilerplate/zipball/master">Download Now!</a> v1.0 (codename Secret Diary)
 
 #### Summary:
 
