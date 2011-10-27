@@ -9,12 +9,12 @@ Conditional comment to add class `iem7` for Window Phone 7
 ```html
 <meta name="HandheldFriendly" content="True">
 ```
-HandheldFriendly tag was used initially by older Palm and Blackberry models as well as browsers like AvantGo.
+The `HandheldFriendly` meta-tag was used initially by older Palm and Blackberry models as well as browsers like AvantGo.
 
 ```html
 <meta name="MobileOptimized" content="320"/>
 ```
-Microsoft indroduced MobileOptimized tag for the PocketPC.
+Microsoft indroduced the `MobileOptimized` tag for the PocketPC.
 
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,12 +25,12 @@ This is more widely supported by modern smartphones, including but not limited t
 ```html
 <link rel="apple-touch-icon-precomposed" sizes="114x114" href="img/h/apple-touch-icon.png">
 ```
-For iPhone 4 with high-resolution Retina display
+For the iPhone 4 with high-resolution [Retina Display](http://www.apple.com/iphone/features/retina-display.html)
 
 ```html
 <link rel="apple-touch-icon-precomposed" sizes="72x72" href="img/m/apple-touch-icon.png">
 ```
-For first-generation iPad
+For the first-generation iPad
 
 ```html
 <link rel="apple-touch-icon-precomposed" href="img/l/apple-touch-icon-precomposed.png">
@@ -40,25 +40,25 @@ For non-Retina iPhone, iPod Touch, and Android 2.1+ devices
 ```html
 <link rel="shortcut icon" href="img/l/apple-touch-icon.png">
 ```
-For nokia devices
+For Nokia devices
 
 ###Mobile Internet Explorer ClearType Technology
 ```html
 <meta http-equiv="cleartype" content="on">
 ```
-Mobile Internet Explorer allows us to activate ClearType technology for smoothing fonts for easy reading
+Mobile Internet Explorer allows us to activate [ClearType](http://www.microsoft.com/typography/whatiscleartype.mspx) technology for smoothing fonts for easy reading
 
 ###iOS web app 
 
 ```html
 <meta name="apple-mobile-web-app-capable" content="yes">
 ```
-Makes web page to run in full screen mode when launched from home screen icon, hides address bar and component bar at the browser top and bottom
+Makes the web page run in full screen mode when launched from the home screen icon; also hides the address bar and component bar at the top and bottom of the browser.
 
 ```html
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 ```
-Styles the bar at the top of browser
+Styles the bar at the top of the browser
 
 ```html
 <link rel="apple-touch-startup-image" href="img/l/splash.png">
