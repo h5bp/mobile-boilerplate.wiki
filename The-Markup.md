@@ -19,7 +19,7 @@ Microsoft indroduced MobileOptimized tag for the PocketPC.
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
-This is more widely supported by modern smartphones, include but not limited to: iOS, Android, Palm Pre, Blackberry, Windows Phone 7.
+This is more widely supported by modern smartphones, including but not limited to: iOS, Android, Palm Pre, Blackberry, Windows Phone 7.
 
 ###Home screen icon set
 ```html
