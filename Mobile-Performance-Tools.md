@@ -1,7 +1,7 @@
 <a href="http://mobile.httparchive.org/" target="_blank">HTTP Archive Mobile</a><br />
 a permanent repository for mobile performance data<br />
 ***
-<a href="http://pmuellr.github.com/weinre/" target="_blank">weinre</a><br />
+<a href="http://phonegap.github.com/weinre/" target="_blank">weinre</a><br />
 weinre is Web Inspector Remote. Pronounced like the word "winery". Or maybe like the word "weiner". Who knows, really.
 ***
 <a href="http://www.webkit.org/blog/1620/webkit-remote-debugging/" target="_blank">Webkit Remote Debugging</a><br />
