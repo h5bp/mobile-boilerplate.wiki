@@ -1,13 +1,14 @@
+Table in progess. **Don't make desicions based on this data yet.**
+
 | *Name* | *Size* | *jQuery API* | *UI* | *Supported devices* |
 | "XUI"://github.com/xui/xui | | "partial":https://github.com/xui/xui-plugins/tree/master/jquery-compat | - | |
 | "Zepto"://github.com/madrobby/zepto | | + | - | |
-| "jQTouch":http://jqtouch.com/ | | + | + | |
-| "Jo":http://joapp.com/ | | - | + | |
+| "jQTouch":http://jqtouch.com/ (Jquery or Zepto required) | 9 KB | + | + | |
+| "Jo":http://joapp.com/ | 57 KB | - | + | |
 | "Sencha Touch":http://www.sencha.com/products/touch/ | | - | + | |
-| "jQuery Mobile":http://jquerymobile.com/ | | + | + | |
-| "jquip":https://github.com/mythz/jquip/ | | + | - | |
-| "jQ.Mobi":https://github.com/appMobi/jQ.Mobi | | + | + | |
-
+| "jQuery Mobile":http://jquerymobile.com/ | 24KB + 7KB | + | + | |
+| "jquip":https://github.com/mythz/jquip/ | 33 KB | + | - | |
+| "jQ.Mobi":https://github.com/appMobi/jQ.Mobi | 10 KB | + | + | |
 
 
 
