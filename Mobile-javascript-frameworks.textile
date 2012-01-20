@@ -1,12 +1,12 @@
-| *Name* | *Size* | *jQuery API* | *UI* | *Supported devices* | 
-| [XUI](//github.com/xui/xui) | | | | | 
-| [Zepto](//github.com/madrobby/zepto) | | | | | 
-| [jQTouch](http://jqtouch.com/) | | | | | 
-| [Jo](http://joapp.com/) | | | | | 
-| [Sencha Touch](http://sencha.com/) | | | | | 
-| [jQuery Mobile](http://jquerymobile.com/) | | | | | 
-| [jquip](https://github.com/mythz/jquip/) | | | | | 
-| [jQ.Mobi](https://github.com/appMobi/jQ.Mobi) | | | | | 
+| *Name* | *Size* | *jQuery API* | *UI* | *Supported devices* |
+| "XUI"://github.com/xui/xui | | | | |
+| "Zepto"://github.com/madrobby/zepto | | | | |
+| "jQTouch":http://jqtouch.com/ | | | | |
+| "Jo":http://joapp.com/ | | | | |
+| "Sencha Touch":http://sencha.com/ | | | | |
+| "jQuery Mobile":http://jquerymobile.com/ | | | | |
+| "jquip":https://github.com/mythz/jquip/ | | | | |
+| "jQ.Mobi":https://github.com/appMobi/jQ.Mobi | | | | |
 
 
 
