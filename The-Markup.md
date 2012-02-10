@@ -17,7 +17,7 @@ The `HandheldFriendly` meta-tag was used initially by older Palm and Blackberry 
 Microsoft indroduced the `MobileOptimized` tag for the PocketPC.
 
 ```html
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width">
 ```
 This is more widely supported by modern smartphones, including but not limited to: iOS, Android, Palm Pre, Blackberry, Windows Phone 7.
 
