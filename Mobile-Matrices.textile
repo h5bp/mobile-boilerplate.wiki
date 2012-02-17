@@ -43,6 +43,7 @@ h2. Samsung:
 | Galaxy S | Android 2.2.1-2.3.4 | Webkit-based | 4.0 in (10.2 cm)  | 800 × 480 px | 233 ppi |
 | Galaxy S II | Android 2.3.3 | Chrome (V8 JavaScript engine) | 4.27 in (10.8 cm) | 800 × 480 px | 218 ppi |
 | Galaxy Nexus | Android 4.0.3 | - | 4.65" (11.8 cm) | 720 x 1280 px | 316 ppi |
+| Focus | Windows Phone 7.5 | IE Mobile 9 | 4" (10.16 cm) | 800 x 480 px | 233 ppi |
 
 h2. Palm:
 
