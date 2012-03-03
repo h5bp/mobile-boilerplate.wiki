@@ -24,3 +24,6 @@ Jdrop provides a place to store JSON data in the cloud. The initial application 
 ***
 <a href="http://www.socketbug.com/" target="_blank">Socketbug</a><br />
 Socketbug is a Remote Debugging Utility which allows you to use modern browsers (both mobile and desktop) to work together to allow you to remotely debug you mobile web applications.
+***
+<a href="http://code.google.com/chrome/mobile/docs/debugging.html" target="_blank">Google Chrome for Android Remote Debugging</a><br />
+Chrome for Android allows you to debug and profile web pages and web apps with the same Chrome Developer Tools you use when developing for the desktop version of Chrome.
