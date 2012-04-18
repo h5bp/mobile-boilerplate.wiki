@@ -23,13 +23,7 @@ MBP.fastButton is used to make instant responsive buttons, 300ms faster to be ex
 **Description:** <br />
 MBP.autogrow is used to make textarea to grow its height while you are entering more lines of text.<br />
 **Usage:** <br />
-`var lineHeight = 14; new MBP.autogrow(document.getElementById("myBtn"),lineHeight);`
-
-###Splash Screen
-**Description:** <br />
-iOS and iPad both can use splash screen, but the dimensions are different, MBP.splash is used to auto detect the browser used to render the page and set the corresponding splash screen. <br />
-**Usage:** <br />
-`new MBP.splash();`
+`var lineHeight = 14; new MBP.autogrow(document.getElementById("myBtn"),lineHeight);
 
  
 
