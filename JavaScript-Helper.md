@@ -17,13 +17,13 @@ MBP.hideUrlBar is used to hide the URL bar at the top of mobile Safari on your i
 **Description:** <br />
 MBP.fastButton is used to make instant responsive buttons, 300ms faster to be exact. (It uses touchstart to detect click event.) <br />
 **Usage:**<br />
-`new MBP.fastButton(document.getElementById("myBtn"), function() {alert("clicked")});`
+`new MBP.fastButton(document.getElementById('myBtn'), function() {alert("clicked")});`
 
 ###Autogrow textarea
 **Description:** <br />
 MBP.autogrow is used to make textarea to grow its height while you are entering more lines of text.<br />
 **Usage:** <br />
-`var lineHeight = 14; new MBP.autogrow(document.getElementById("myBtn"),lineHeight);
+`new MBP.autogrow(document.getElementById('myTextarea'), 14); // 14 -- line height`
 
  
 
