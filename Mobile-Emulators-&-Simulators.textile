@@ -1,0 +1,13 @@
+h2. Mobile development tools for the working class 
+
+| *Model* | *Official* | *Platform* | *Type* | *Browser testing* | *Compatibility* |
+| <a href="https://developer.apple.com/devcenter/ios/index.action#downloads" target="_blank">Apple iOS</a> | Official | iOS | Simulator | Safari | Mac |
+| <a href="http://developer.android.com/sdk/index.html" target="_blank">Google Android</a> | Official | Android | Emulator | Android | Win, Mac, Unix |
+| <a href="http://www.forum.nokia.com/info/sw.nokia.com/id/ec866fab-4b76-49f6-b5a5-af0631419e9c/S60_All_in_One_SDKs.html" target="_blank">Nokia Symbian</a> | Official | Symbian | Emulator | S60 Browser | Win |
+| <a href="http://www.microsoft.com/downloads/en/details.aspx?FamilyID=04704acf-a63a-4f97-952c-8b51b34b00ce" target="_blank">Windows Phone 7</a> | Official | Windows Phone | Emulator | Internet Explorer | Win |
+| <a href="http://us.blackberry.com/developers/resources/simulators.jsp" target="_blank">BlackBerry</a> | Official | RIM OS | Emulator | RIM Browser | Win |
+| <a href="http://developer.palm.com/index.php?option=com_content&view=article&id=1788&Itemid=55" target="_blank">HP webOS</a> | Official | webOS | Virtual Machine | webOS | Win, Mac, Unix |
+| <a href="http://www.opera.com/developer/tools/" target="_blank">Opera Mobile</a> | Official | multi-platform | Simulator | Opera Mobile | Win, Mac, Unix |
+| <a href="http://www.opera.com/mobile/demo/" target="_blank">Opera Mini</a> | Official | multi-platform | Online Emulator | Opera Mini | Win, Mac, Unix |
+| <a href="http://www.mozilla.com/en-US/mobile/download/" target="_blank">Firefox for Mobile</a> | Official | multi-platform | Simulator | Firefox Mobile | Win, Mac, Unix |
+
