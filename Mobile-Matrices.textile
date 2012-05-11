@@ -65,7 +65,7 @@ h2. Nokia:
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
 | N900 | Maemo | MicroB (Gecko based) | 3.5" (8.89 cm) | 480 × 800 px | 267ppi |
 | E72 | Symbian OS v9.3 | NokiaBrowser 7.3.1.26 | 2.36" (5.99 cm) | 320 × 240 px | - |
-| Lumia 900 | Windows Phone 7 | IE Mobile 9 | 4.3" (10.92 cm) | 480 x 800 px | 217ppi |
+| Lumia 900 | Windows Phone 7.5 | IE Mobile 9 | 4.3" (10.92 cm) | 480 x 800 px | 217ppi |
 
 h2. Kindle:
 
