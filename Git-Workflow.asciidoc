@@ -41,7 +41,7 @@ git fetch origin
 git rebase origin/master
 ----
 
-=== 7) Git push local master into origin/master
+=== 4) Git push local master into origin/master
 ----
 git push origin master
 ----
