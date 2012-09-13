@@ -38,6 +38,9 @@ git rebase this_is_my_working_branch
 === 3) Fetch and rebase the latest from the origin/master
 ----
 git fetch origin
+----
+
+----
 git rebase origin/master
 ----
 
