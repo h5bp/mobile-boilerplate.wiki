@@ -25,7 +25,13 @@ git checkout -b this_is_my_working_branch
 === 2) Work on your code. Once satisfied, commit the changes and rebase into local master branch
 ----
 git commit -m "[#XXX] This is the latest commit"
+----
+
+----
 git checkout master
+----
+
+----
 git rebase this_is_my_working_branch
 ----
 
