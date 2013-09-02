@@ -1,6 +1,6 @@
 ## List of mobile bookmarklets for debugging:
 
-<a href="http://getfirebug.com/firebuglite#Stable" target="_blank">Firebug Lite Stable</a> - this is the main distribution channel. The Stable Channel is updated with features and bug fixes once they have been properly tested in the Beta channel.<br /><br />
+<a href="http://getfirebug.com/firebuglite#Stable" target="_blank">Firebug is Lite Stable</a> - this is the main distribution channel. The Stable Channel is updated with features and bug fixes once they have been properly tested in the Beta channel.<br /><br />
 <a href="http://getfirebug.com/firebuglite#Debug" target="_blank">Firebug Lite Debug</a> - the Debug channel uses the same version as the Stable channel but with different pre-configurations to make it easier to debug Firebug Lite itself.<br /><br />
 <a href="http://getfirebug.com/firebuglite#Beta" target="_blank">Firebug Lite Beta</a> - the Beta channel is where the new features and fixes are polished. It should be considerably stable (no known regression), but it may contain some bugs and some features may be incomplete.<br /><br />
 <a href="http://getfirebug.com/firebuglite#Developer" target="_blank">Firebug Lite Developer</a> - the Developer channel is where the ideas get created and tested. Once it is tied directly to our code repository you'll get the most recent code possible and will receive updates much more frequently than other channels. At the other hand, the Developer channel can be very unstable at times and the initial load can be slower.<br /><br />
