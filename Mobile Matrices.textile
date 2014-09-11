@@ -4,7 +4,7 @@ h2. Apple:
 
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
 | iPhone (Original, 3G, 3GS) | iOS 1.0 - 5.0.1 | Mobile Safari | 3.5" (8.9 cm) | 320 × 480 px | 162ppi |
-| iPhone 4 | iOS 4.0 - 6.1 | Mobile Safari | 3.5" (8.9 cm) | 640 x 960 px | 326ppi |
+| iPhone 4 | iOS 4.0 - 7.1.1 | Mobile Safari | 3.5" (8.9 cm) | 640 x 960 px | 326ppi |
 | iPhone 4S | iOS 4.0 - 8.0 | Mobile Safari | 3.5" (8.9 cm) | 640 x 960 px | 326ppi |
 | iPhone 5 | iOS 6.0 - 8.0 | Mobile Safari | 4" (10 cm) | 640 x 1136 px | 326ppi |
 | iPhone 6 | iOS 8.0 | Mobile Safari | 4.7" (11.9 cm) | 1334 x 750 px | 326ppi |
